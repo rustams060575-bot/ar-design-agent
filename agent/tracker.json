@@ -9298,6 +9298,318 @@
       "status": "rejected",
       "score": 6,
       "at": "2026-11-29T02:05:45+00:00"
+    },
+    "hn:50686131": {
+      "name": "Videotex-UI",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-29T14:03:05+00:00"
+    },
+    "signal:c092e1c86db80fbf": {
+      "name": "Boba Bhai raises $18M Series B to expand stores, launch new brands",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:03:09+00:00"
+    },
+    "job:29105ce697e1d5b5": {
+      "name": "Sr. Software Engineer, (Fullstack/Frontend) - hims &#038; hers",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:03:13+00:00"
+    },
+    "hn:50685265": {
+      "name": "Appstore for your AI (that also checks for malware)",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:03:17+00:00"
+    },
+    "signal:ab2675caf4a70d12": {
+      "name": "«Неудачный пилот стоит сезона»: как стартапы для АПК в Татарстане ищут деньги на запуск",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:03:21+00:00"
+    },
+    "hn:50687501": {
+      "name": "Roomzine",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:03:26+00:00"
+    },
+    "signal:b335716c849529c9": {
+      "name": "Таджикистан и Россия планируют создать совместный промышленный парк",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-29T14:03:28+00:00"
+    },
+    "signal:4934015669612234": {
+      "name": "Bootstrapped Companies in India: 12 That Grew Without VC Money - Startupmentors",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:03:30+00:00"
+    },
+    "hn:50685229": {
+      "name": "next-fast-i18n",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:03:33+00:00"
+    },
+    "signal:4542ef458462f9e3": {
+      "name": "MSA Welcomes Steven Lindenstruth as Senior Endpoint Automation Engineer",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:03:36+00:00"
+    },
+    "signal:4ea3390649891e15": {
+      "name": "All tourist services in one place. A platform called Visit Kyrgyz will appear in Kyrgyzstan.",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:03:40+00:00"
+    },
+    "signal:85ba8ef109f0ab08": {
+      "name": "Європейський Defense Tech залучив понад €1 млрд за листопад, більш ніж половину з цієї суми отримала компанія українського походження",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:03:46+00:00"
+    },
+    "signal:bec5d89f077fd73c": {
+      "name": "Maple raises $5.3M seed led by EPIC Ventures for AI that keeps your data private, even from Maple",
+      "status": "alert_only",
+      "score": 7,
+      "at": "2026-11-29T14:04:01+00:00"
+    },
+    "signal:03e72f100efac950": {
+      "name": "IIT Kharagpur batchmates' Unsiloed AI raises $7.5 million led by Felicis",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:04+00:00"
+    },
+    "signal:66a4db831198f85e": {
+      "name": "Yungbld bottles the salon for haircare startup Vollie",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-29T14:04:08+00:00"
+    },
+    "signal:46084b39c1d71aca": {
+      "name": "{Funding Alert} Orthopaedic Healthcare Startup OSSO Raises Rs 2.5 Cr",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:12+00:00"
+    },
+    "signal:970000aa112e780c": {
+      "name": "VitusCare raises USD 3.21M in Series B round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:16+00:00"
+    },
+    "signal:d81abc9136e519a9": {
+      "name": "Стартап Embo в сфере робототехники на базе ИИ привлёк $110 млн в посевном раунде, который возглавила A16z",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:04:21+00:00"
+    },
+    "signal:3d727ed232098633": {
+      "name": "Lakshya Aerotech Raises ₹2.5 Crore Seed for Physical AI",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:24+00:00"
+    },
+    "signal:a885897e066325d9": {
+      "name": "Free period products startup On the House raises $5.5 million Series A",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:28+00:00"
+    },
+    "signal:970e7fbbbcc68201": {
+      "name": "Казахстанец создал ИИ-агента в США и привлек больше $2 млн инвестиций",
+      "status": "alert_only",
+      "score": 8,
+      "at": "2026-11-29T14:04:44+00:00"
+    },
+    "signal:c048155d92442b8d": {
+      "name": "Uralchem Introduces SOLAR Calcium Nitrate Fertiliser in India",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:04:47+00:00"
+    },
+    "signal:556697d4fafd5ac7": {
+      "name": "Sooner raises USD 20 mn seed round + Iliad Partners closes USD 33.4 mn fund as UAE startup funding picks up after October lull",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:52+00:00"
+    },
+    "signal:aed93c732ce667ca": {
+      "name": "$48.5M for Everful to make sourcing easier for global companies",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:04:56+00:00"
+    },
+    "signal:7a8bc6640bc44da0": {
+      "name": "Zipher A Data Analytics Platform Built For Agents Raises $53 Million",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:04:59+00:00"
+    },
+    "signal:7c76b4388991f04d": {
+      "name": "This CEO went from top Manhattan babysitter to running a $100 million-a-year AI startup",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-29T14:05:02+00:00"
+    },
+    "signal:8d1c01fdaef54bfe": {
+      "name": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:06+00:00"
+    },
+    "signal:a8dc9b5721671fe6": {
+      "name": "DLI-backed C2i Semiconductors raises $15 million from Peak XV, marking largest funding round for Indian chip startup",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:09+00:00"
+    },
+    "signal:b48416202d641cf5": {
+      "name": "Accel’s Prashanth Prakash Outlines Three Investor Priorities To Drive India’s IP-led Growth",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:12+00:00"
+    },
+    "signal:e48fadd4db18dc79": {
+      "name": "ТОП-10 лучших производителей мебели под ключ для всей квартиры и дома: рейтинг 2026–2027",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:14+00:00"
+    },
+    "signal:5fc4e0fd431d3005": {
+      "name": "Humyn Labs raises $47 million for robot training data infrastructure",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:18+00:00"
+    },
+    "signal:942265da9cc94ee9": {
+      "name": "Two IIT Patna grads leave tech jobs to build robots, raise Rs 22.36 crore for startup",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:21+00:00"
+    },
+    "signal:4887ea1987968a2d": {
+      "name": "Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:25+00:00"
+    },
+    "signal:a0d25d8cc06db7ea": {
+      "name": "The Week’s 10 Biggest Funding Rounds: $400M For Neurotech Leads, Followed By Big Deals For AI, Fintech, Biotech And More",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:28+00:00"
+    },
+    "signal:ac1567e521c0a3ad": {
+      "name": "Нейросети и ограничения мобильного интернета: пора ли менять подход к разработке сайтов?",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:31+00:00"
+    },
+    "signal:b0f4e66eb3fcc055": {
+      "name": "Protein startup funding nears 2025 total as deal activity cools",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:33+00:00"
+    },
+    "signal:7107cbf8707e5cfd": {
+      "name": "Lute Raises $20M in Funding to Develop Touch-Based AI Models for Robots",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:05:37+00:00"
+    },
+    "signal:434a6d6dd354c26a": {
+      "name": "Linq Raises $90 Million Series B to Build Messaging Infrastructure for AI Agents",
+      "status": "alert_only",
+      "score": 7,
+      "at": "2026-11-29T14:05:51+00:00"
+    },
+    "signal:f7b0be16a705bb11": {
+      "name": "The new hot job in law doesn’t require a JD",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:54+00:00"
+    },
+    "signal:25bf3d6132bf18b3": {
+      "name": "UAE's Sooner raises $20 million to expand home financing solutions",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:05:57+00:00"
+    },
+    "signal:3b5fb15e0633f837": {
+      "name": "Payhawk and Dronamics backer Eleven secures €57 million first close of its fourth fund, targets €100 million",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:05:59+00:00"
+    },
+    "signal:b66a0ecbdaa1b83b": {
+      "name": "AI Under Supervision: A New Technology Segment Is Taking Shape",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:02+00:00"
+    },
+    "signal:bc3b7e1c12624a41": {
+      "name": "India AI Funding Hits $1.6B, Up 96% to a 7-Year High",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:04+00:00"
+    },
+    "signal:f420ae92195d3c0a": {
+      "name": "Qatar's Tech Startup Community Awards return for third edition",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-29T14:06:07+00:00"
+    },
+    "signal:4eac39a7e2fd12bd": {
+      "name": "Comet Scales D2C Footwear Business With New Stores and Product Development",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-29T14:06:13+00:00"
+    },
+    "signal:e313f1b00c10473c": {
+      "name": "Firebird plans to double AI investment in Armenia to $8 billion: THIS WEEK IN BUSINESS",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:16+00:00"
+    },
+    "signal:f56700c1bea68005": {
+      "name": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:19+00:00"
+    },
+    "signal:737dcb296ca76641": {
+      "name": "NUE Power Corp. Upgrades to the OTCQB Venture Market",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:23+00:00"
+    },
+    "signal:cc54c85e3949779d": {
+      "name": "Why ARR Per Employee is a BS Metric | Message-Market vs. Product-Market Fit | Juicebox Co-founder｜20VC",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-29T14:06:26+00:00"
+    },
+    "signal:ad4f786dbfc677d9": {
+      "name": "Bolna Builds Its Own Speech Model to Catch What Voice AI Misses",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-29T14:06:29+00:00"
+    },
+    "signal:4a4da78a70d3459b": {
+      "name": "Sooner raises $20 million in seed round",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:06:33+00:00"
+    },
+    "signal:03e5a1f335d20950": {
+      "name": "Sona8 Launches AI Voice Agents for Staff Interviews",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-29T14:06:38+00:00"
     }
   },
   "contacted_domains": [
