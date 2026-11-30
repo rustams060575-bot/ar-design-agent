@@ -9610,6 +9610,258 @@
       "status": "rejected",
       "score": 6,
       "at": "2026-11-29T14:06:38+00:00"
+    },
+    "hn:50694160": {
+      "name": "Just Dashboard 0.9.1 out, open-source Linux full management dashboard",
+      "status": "rejected",
+      "score": 4,
+      "at": "2026-11-30T02:03:28+00:00"
+    },
+    "job:21c5ea972830ca5c": {
+      "name": "PostHog is hiring for a position of Animator & Motion Graphics Designer in Remote",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T02:03:34+00:00"
+    },
+    "hn:50690382": {
+      "name": "Verify what an AI agent decided, offline, without trusting the vendor",
+      "status": "rejected",
+      "score": 3,
+      "at": "2026-11-30T02:03:37+00:00"
+    },
+    "hn:50687990": {
+      "name": "Break the 8 Mirror Maze",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:03:41+00:00"
+    },
+    "signal:5ef28958b206004d": {
+      "name": "«Неудачный пилот стоит сезона»: как стартапы для АПК в Татарстане ищут деньги на запуск",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:03:44+00:00"
+    },
+    "hn:50690320": {
+      "name": "Built a Interview Simulation App",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:03:49+00:00"
+    },
+    "hn:50689201": {
+      "name": "DungeonSlash",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:03:51+00:00"
+    },
+    "signal:8d4ea48b089df161": {
+      "name": "Kyrgyzstan and Georgia intend to enhance cooperation in the field of transport",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T02:03:54+00:00"
+    },
+    "signal:76179a84bbad8640": {
+      "name": "Компания Neuralink получила разрешение на проведение испытаний имплантов в мозгу для лечения пациентов с БАС",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:03:57+00:00"
+    },
+    "hn:50693366": {
+      "name": "macOS app for quick photo editing. Simple UI, fast results",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T02:04:00+00:00"
+    },
+    "signal:9ba85d3b53bee5b2": {
+      "name": "Американський стартап з доставки товарів дронами Zipline залучив $1,5 млрд за оцінки $21,5 млрд",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:07+00:00"
+    },
+    "hn:50691041": {
+      "name": "Agents Director, an alpha app for assembling AGENTS.md files",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:13+00:00"
+    },
+    "signal:dba871033daaa577": {
+      "name": "Embo Funding: $110M Seed Round Led by Andreessen Horowitz",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T02:04:18+00:00"
+    },
+    "signal:f5599dda35e0fb03": {
+      "name": "В Узбекистане запустят международный конкурс стартапов с призовым фондом 5 миллионов долларов",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:04:20+00:00"
+    },
+    "signal:20f3211583146024": {
+      "name": "Провідний український розробник систем зв’язку для війська залучив $5 млн: куди спрямують кошти",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:24+00:00"
+    },
+    "hn:50689297": {
+      "name": "Multi Agent Orchestration Setup",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:29+00:00"
+    },
+    "signal:298a467e3fa5e119": {
+      "name": "Every залучила 17,5 млн доларів у раунді серії A за оцінки в 110 млн доларів, щоб допомогти командам упроваджувати ШІ",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T02:04:34+00:00"
+    },
+    "signal:5cf5d2277ad0a823": {
+      "name": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:38+00:00"
+    },
+    "signal:5381037094d0b54c": {
+      "name": "AI Peptide Drug Lab Capable Raises $38M Seed to Automate Drug Discovery",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T02:04:42+00:00"
+    },
+    "signal:3a7abcbf5d99ff8f": {
+      "name": "MediaX Agency Launches Revamped Platform Dedicated to Crypto Press Release Distribution Services",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:46+00:00"
+    },
+    "signal:337f6c4843198955": {
+      "name": "Startup news and updates: Daily roundup (November 25, 2026)",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:04:48+00:00"
+    },
+    "signal:857a64784e062f99": {
+      "name": "XEBO.ai Bags $10.5 Mn To Expand Its Customer Experience Platform",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:52+00:00"
+    },
+    "signal:41cd4a0595081cd2": {
+      "name": "Matters.AI Raises ₹115 Cr in Pre-Series A Round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:04:56+00:00"
+    },
+    "signal:0d52b036880dd7ce": {
+      "name": "Студия EA Motive обновила сайт накануне The Game Awards — возможно, в честь новостей о Marvel's Iron Man",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:04:59+00:00"
+    },
+    "signal:600b9601e2d90b31": {
+      "name": "Top App Development Companies (2026)",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:01+00:00"
+    },
+    "signal:762ddd6712732dec": {
+      "name": "Dunzo Co-Founder Kabeer Biswas’ AI Startup M Raises $9 Mn In RTP Global-Led Round",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T02:05:04+00:00"
+    },
+    "signal:9ce163a128255b75": {
+      "name": "Indian space startup SatSure raises INR 600 crore from government-backed space fund",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:05:08+00:00"
+    },
+    "signal:b68d63c3c80bd4f5": {
+      "name": "NYC Tech Week in Review: 11/15/26 – 11/21/26",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:10+00:00"
+    },
+    "signal:d8ae267bd3ea2ee1": {
+      "name": "Model ML raises $250 million",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:05:14+00:00"
+    },
+    "signal:56ba477e7108fe41": {
+      "name": "10 Highest-Paying Engineering Jobs in the US",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T02:05:16+00:00"
+    },
+    "signal:bce65c127d387701": {
+      "name": "Lego about halfway to hiring goal for $1B Chesterfield factory slated to open next year",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:19+00:00"
+    },
+    "signal:eb02767c7f9687d4": {
+      "name": "🏗️ Sterling, VA Engineering Jobs with Multiple Openings",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:22+00:00"
+    },
+    "signal:e41070174391d0ef": {
+      "name": "OPay’s New York IPO Filing Raises Questions Over Employee Share Ownership",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:25+00:00"
+    },
+    "signal:08a6f5ddb25e633e": {
+      "name": "Lemonpeel AI Video Production Platform Raises USD 1 Million Pre-Seed",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:05:29+00:00"
+    },
+    "signal:8b74796dc39c1325": {
+      "name": "Top 10 AI Marketing Platforms Helping Brands Automate Digital Campaigns",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T02:05:32+00:00"
+    },
+    "signal:f799254acc0ee63f": {
+      "name": "Sippi Kids Launches \"Sell a Sippi, Donate a Sippi\" Holiday Match to Help Feed New Jersey Kids",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T02:05:35+00:00"
+    },
+    "signal:c14dcd96b2a9b38e": {
+      "name": "DTC Launches SigLINK Compact IP Data Link for Small Drones",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T02:05:39+00:00"
+    },
+    "signal:e59f43b105bb11cf": {
+      "name": "Press conference of Enterprise Incubator Foundation’s director Bagrat Yengibaryan and Startup accelerator manager of Microsoft Innovation Center Armenia Artashes Vardanyan",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:41+00:00"
+    },
+    "signal:d8982a901bf804cd": {
+      "name": "Israeli-founded Q.security raises $11.5M to fight quantum cyber threats",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T02:05:46+00:00"
+    },
+    "signal:9ff82e6286e34ec1": {
+      "name": "Nvidia Halts Server Shipments to Four Southeast Asian Countries Over Export Compliance Review",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:48+00:00"
+    },
+    "signal:78c50bc355d06a4d": {
+      "name": "The Jet Engine That Could Power AI and Supersonic Flight｜Y Combinator Startup Podcast",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:51+00:00"
+    },
+    "signal:4775c4dd811b47db": {
+      "name": "Who is Sam Altman, the OpenAI CEO behind ChatGPT? - أراجيك",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T02:05:54+00:00"
     }
   },
   "contacted_domains": [
