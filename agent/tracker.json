@@ -9862,6 +9862,366 @@
       "status": "rejected",
       "score": 1,
       "at": "2026-11-30T02:05:54+00:00"
+    },
+    "hn:50698182": {
+      "name": "Open-Source Shadcn Chart Generator",
+      "status": "rejected",
+      "score": 3,
+      "at": "2026-11-30T14:03:32+00:00"
+    },
+    "hn:50697831": {
+      "name": "How do you approach testing AI-powered features in applications?",
+      "status": "alert_only",
+      "score": 8,
+      "at": "2026-11-30T14:03:52+00:00"
+    },
+    "hn:50695529": {
+      "name": "I can't come to a conclusion about AI. What should I do?",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:03:54+00:00"
+    },
+    "signal:ddae0c7ad0b99cf0": {
+      "name": "AI Agent Swarm Startup Rival Exits Stealth With $10 Million In Funding",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:03:58+00:00"
+    },
+    "hn:50696223": {
+      "name": "MinGent",
+      "status": "rejected",
+      "score": 3,
+      "at": "2026-11-30T14:04:02+00:00"
+    },
+    "signal:d4f46f6645d12153": {
+      "name": "В Кыргызстане определили победителей конкурса стартапов \"KEL Start\"",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:04:05+00:00"
+    },
+    "signal:69807a29091ca4f4": {
+      "name": "Мамина любовь превратилась в креативный стартап. История Мээрим Эсенбаевой",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:04:08+00:00"
+    },
+    "signal:9e871f4c849ed82a": {
+      "name": "Tech Moves: AWS nabs Salesforce exec; former OpenAI employees launch Seattle startup; Portal hire",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:04:13+00:00"
+    },
+    "job:2176654ba9bde846": {
+      "name": "Dental CAD Designer - Crowns (exocad / 3Shape) - Snap Dental Labs",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:04:16+00:00"
+    },
+    "signal:118b74cd0c339cf6": {
+      "name": "Таджикистан рассчитывает сдержать цены на топливо за счет отмены импортных пошлин",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:04:18+00:00"
+    },
+    "signal:f75fc4015f17bac2": {
+      "name": "Windward Community College program helps entrepreneurs launch businesses in 8 weeks",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:04:21+00:00"
+    },
+    "signal:9141df12c460fb0e": {
+      "name": "Таджикистан предложил инвесторам осваивать месторождения критически важных металлов",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:04:23+00:00"
+    },
+    "hn:50696515": {
+      "name": "Knarra",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:04:28+00:00"
+    },
+    "signal:2da9b0a8ba1cf99c": {
+      "name": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:04:31+00:00"
+    },
+    "signal:d57f86d018f8ede0": {
+      "name": "Як студентка Ліги Плюща створила оборонний стартап в Україні і залучила $5 млн",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:04:34+00:00"
+    },
+    "signal:52d5da8c40fd0717": {
+      "name": "Alike raises $5.5M to keep AI coding agents from duplicating work",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:04:38+00:00"
+    },
+    "signal:8ed86cd9a09b2c1a": {
+      "name": "«Придивляємося до інших компаній»: Norda Dynamics поглинула два стартапи за рік і розглядає нові M&A — інтерв’ю з CEO Назаром Бігуном",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:04:42+00:00"
+    },
+    "signal:3882ee2f11a52669": {
+      "name": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:04:44+00:00"
+    },
+    "signal:c240472e5b7aa559": {
+      "name": "Український стартап Pai Defence вийшов зі стелсу й залучив $5 млн на систему, яка виявляє дрони пасивними датчиками",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:04:47+00:00"
+    },
+    "signal:28fc518b646f4f05": {
+      "name": "Astana Hub заинтересован в расширении сотрудничества с Азербайджаном в сфере стартапов (Эксклюзив) - Trend",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:04:50+00:00"
+    },
+    "signal:c797b28dd1b11231": {
+      "name": "Фільм про шахрайку Елізабет Голмс зібрав понад $100 мільйонів у світовому прокаті — у грудні його покажуть в Україні",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:04:52+00:00"
+    },
+    "signal:13faf021f4093488": {
+      "name": "Robotics Firm Embo Raises $110M Seed Round Led by Andreessen Horowitz",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:04:56+00:00"
+    },
+    "signal:4dd6b3f98ee0e238": {
+      "name": "Індійський стартап Astrobase залучив $75 млн на багаторазові ракети — TechCrunch",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:00+00:00"
+    },
+    "signal:d57ac957c0db5415": {
+      "name": "Layoff Tracker: Capricor could lay off hundreds in wake of FDA rejection",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:05:02+00:00"
+    },
+    "signal:041f8792b959cc33": {
+      "name": "Ripik.ai raises $14 mn series B funding led by Gaja Capital",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:05+00:00"
+    },
+    "signal:128f8442c8462b1b": {
+      "name": "Як выскочил к зрителям в цирке Бишкека (Видео)",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:05:07+00:00"
+    },
+    "signal:9d802247ca363fb2": {
+      "name": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:11+00:00"
+    },
+    "signal:162fd99c2f4acb7d": {
+      "name": "Alike Raises $5.5M to Coordinate AI Coding Agents",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:15+00:00"
+    },
+    "signal:a30d8f00b2c391f3": {
+      "name": "Субботний венчур: миллионы рублей на ремонт квартир и продвижение в нейросетях",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:05:19+00:00"
+    },
+    "signal:6de4de62a11c1c8d": {
+      "name": "Razor Capital raises $75M second fund for India's growth-stage startups",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:05:21+00:00"
+    },
+    "signal:cb6a432cb6088594": {
+      "name": "OWASP Top 10 в ASP.NET Core: що ви перевіряєте перед релізом?",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:05:24+00:00"
+    },
+    "signal:ef9407101f528ad7": {
+      "name": "Staera Semiconductor Raises $4.6M Pre-Seed Round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:30+00:00"
+    },
+    "signal:843b9a0bbe441c6c": {
+      "name": "Ripik.ai Raises $14 Million in Series B Round Led by Gaja Capital",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:05:34+00:00"
+    },
+    "signal:33c645e8e73730cf": {
+      "name": "AI privacy demand pushes Virginia startup Hardshell to early $5M seed",
+      "status": "alert_only",
+      "score": 8,
+      "at": "2026-11-30T14:05:50+00:00"
+    },
+    "signal:85c3473e5208710e": {
+      "name": "FT: Британия привлечет 500 млн фунтов частных инвестиций на оборону",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:05:52+00:00"
+    },
+    "signal:be85ef431b8bc55d": {
+      "name": "Scindia announces advisory panel to resolve telecom startup, MSME matters",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:05:55+00:00"
+    },
+    "signal:a3e29e6cd8e46907": {
+      "name": "Stock broking startup Sahi in talks to raise $60 million from 360 One, others at $600 million valuation",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:05:58+00:00"
+    },
+    "job:ec24a1fbb87fdd6d": {
+      "name": "Commercial Counsel - Socket",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:01+00:00"
+    },
+    "signal:e1109adf7cd7fc09": {
+      "name": "HTML5 App Developers (2026)",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:06:04+00:00"
+    },
+    "signal:e8032b47d831aa84": {
+      "name": "Aeravti Ventures launches ₹300 cr second fund, secures 50% at first close",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:07+00:00"
+    },
+    "job:990e5903b2da317c": {
+      "name": "Technical Enablement Manager - Socket",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:06:09+00:00"
+    },
+    "signal:3a17f904e80fc603": {
+      "name": "Exclusive / UAE fintech Ziina raises $52 million in Silicon Valley VC-led round",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-11-30T14:06:13+00:00"
+    },
+    "signal:898de6b087fe785f": {
+      "name": "Ручная работа — новый люкс? Как создавать с ИИ, когда все устали от нейроконтента",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:16+00:00"
+    },
+    "signal:3e0674ddfa69c7b0": {
+      "name": "Astrobase Space Technologies Raises $75 Mn In Series A Funding",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:19+00:00"
+    },
+    "signal:c15a5d9c01521924": {
+      "name": "Bengaluru startup raises $75 million to develop reusable rockets",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:23+00:00"
+    },
+    "signal:8a1efd1043b31f2b": {
+      "name": "Are Automotive Engineers In Demand Across US and Canadian Markets",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:26+00:00"
+    },
+    "signal:569b76369b416902": {
+      "name": "IIT Patna graduates who worked at Amazon and Google raise Rs 22.36 crore for their Bengaluru robotics startup",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:29+00:00"
+    },
+    "signal:8dbcc145d9fb21e4": {
+      "name": "Ripik.ai Raises $14 Mn In Series B Funding Led By Gaja Capital",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:32+00:00"
+    },
+    "signal:33273f9626df6193": {
+      "name": "10 нейросетей для создания логотипов в 2026 году",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:35+00:00"
+    },
+    "signal:2c6750b73f1fa9c9": {
+      "name": "Finnable raises $43m in Series C funding to grow lending portfolio",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:38+00:00"
+    },
+    "signal:8866d892b7eee4ad": {
+      "name": "The AI Insider Funding Pulse",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:41+00:00"
+    },
+    "signal:b9004acb408adaa5": {
+      "name": "Ripik.ai raises $14 million to develop factory AI, digital twins and robotics",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:46+00:00"
+    },
+    "signal:1cb4d690e559fee3": {
+      "name": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:50+00:00"
+    },
+    "signal:ced986206f881365": {
+      "name": "Flatbush building collapse victims may face long, uncertain road to accountability",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:06:52+00:00"
+    },
+    "signal:37509a097f5722cc": {
+      "name": "India AI Startup Rocket to Shut Down End of December After CEO's Serious Illness Derails Fundraising",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:06:55+00:00"
+    },
+    "signal:f88c291aa98378f3": {
+      "name": "Indian startup Astrobase raises $75 million to develop reusable rockets",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:06:59+00:00"
+    },
+    "signal:967dc9992c25a3a5": {
+      "name": "Global Tech Weekend to host startup pitch competition on Tbilisi Ferris wheel",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-11-30T14:07:01+00:00"
+    },
+    "signal:89c11488878fca65": {
+      "name": "EXCLUSIVE: Amsterdam’s Briqs raises €1.5 million to enable own-brand merchant financing for payment companies",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-11-30T14:07:04+00:00"
+    },
+    "signal:96f2b97e3ed10998": {
+      "name": "Armenia sees no need for Russian military base, Pashinyan says",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-11-30T14:07:06+00:00"
+    },
+    "signal:98af0cd6703b77eb": {
+      "name": "JUST CORSECA Launches Two Bluetooth Speakers, JC ROXX and JC JAGUAR, Starting at Rs 9,999",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-11-30T14:07:11+00:00"
     }
   },
   "contacted_domains": [

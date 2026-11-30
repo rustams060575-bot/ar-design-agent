@@ -215,6 +215,12 @@
    "slot": "evening",
    "checked": 42,
    "approved": 0
+  },
+  {
+   "date": "2026-11-30",
+   "slot": "morning",
+   "checked": 60,
+   "approved": 2
   }
  ]
 }
