@@ -15,7 +15,9 @@ const PATTERNS = {
   continue: [/продолж/, /возобнов/, / сними (с )?пауз/, / поехали /, / работай дальше/, / дальше работ/, / жми дальше/, / запуска(й|ем) /, / запусти/],
   preview: [/ покаж/, / показ(ать|ывай)/, /превью/, / пришли/, / скинь/, / глян/, /посмотр/, / что (уже )?(получил|вышло|есть)/],
   status: [/ как (у нас |там |идут )?дела/, /статус/, / сколько (еще|осталось|времени|ждать)/, /прогресс/, / на каком (этапе|шаге)/,
-           / что (сейчас|там) (идет|делаешь|происходит)/, / долго (еще )?/, / когда (будет|готов|закончи)/, / как (идет|продвига)/, / что происходит/],
+           / что (сейчас|там) (идет|делаешь|происходит)/, / долго (еще )?/, / когда (будет|готов|закончи)/, / как (идет|продвига)/, / что происходит/,
+           /стади/, / на как(ом|ой) (этапе|шаге|стадии)/, / (идет|идут) (ли )?(рендер|производств|генерац)/, / что с (фильмом|рендером|производством|роликом)/,
+           / где (мы|сейчас)/, / (готов|готово) ли /, / сколько (плейт|кадр|сцен)/],
   approve: [/утвержд/, /утверд/, /одобр/, / (мне )?нравит/, / приним/, /годится/, /подходит/, / беру /, / оставля(ем|й)/, / отлично /, / супер /, / класс /],
   retry: [/передел/, /перерендер/, / заново /, / еще раз/, / (другой|новый) дубль/, / не нравит/, / повтор/, / пересн/, / не то /],
 };
@@ -25,7 +27,9 @@ const FUZZY = {
   приостанови: "pause", останови: "pause", пауза: "pause", паузу: "pause", продолжай: "continue", продолжить: "continue",
   продолжаем: "continue", покажи: "preview", превью: "preview", статус: "status", автономно: "auto", самостоятельно: "auto",
 };
-const PROD = /фильм|ролик|дубл|сцен|рендер|производств|кадр| шот|клип|numero|нумеро|превью|движ(ок|ка)|монтаж|генерац/;
+const PROD = /фильм|ролик|дубл|сцен|рендер|производств|кадр| шот|клип|numero|нумеро|превью|движ(ок|ка)|монтаж|генерац|first ?light|ферст ?лайт|blender|блендер|плейт|превиз|previz|wan |comfy/;
+// A question about production with no explicit command is a status request (owner: "на какой стадии рендер?" must reach James).
+const QUESTION = /(^|[\s,.!])(как|что|где|когда|сколько|какой|какая|какое|какие|какую|на какой|на каком|идет ли|идёт ли|готов ли)\s|\?\s*$/;
 
 function lev(a, b) {
   if (Math.abs(a.length - b.length) > 2) return 9;
@@ -48,7 +52,14 @@ function classify(raw) {
   if (/ не (утвержд|одобр|принима)/.test(tp)) { hits.delete("approve"); hits.add("retry"); }
   if (/ не (надо |нужно )?(останавлив|приостан|пауз|ставь на пауз)/.test(tp)) { hits.delete("pause"); hits.add("continue"); }
   if (/ не (надо |нужно )?(продолж|запуск)/.test(tp)) { hits.delete("continue"); hits.delete("auto"); hits.add("pause"); }
-  return { intents: [...hits], prodWords: PROD.test(tp), words: words.length };
+  const prodWords = PROD.test(tp);
+  // A QUESTION about production is only ever a status request: "когда продолжишь рендер?" / "отлично, а на какой стадии?"
+  // must not continue, pause, approve or retry anything. Long status questions are allowed (length gate in ar_director
+  // is 25 words), because a status reply has no side effects.
+  if (QUESTION.test(String(raw || "").toLowerCase().trim()) && (prodWords || hits.has("status"))) {
+    return { intents: ["status"], prodWords, words: Math.min(words.length, 25), question: true };
+  }
+  return { intents: [...hits], prodWords, words: words.length };
 }
 
 // Resolve several hits into one action (or an ambiguity to ask about). status may ride along with an action.
