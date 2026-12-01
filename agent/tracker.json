@@ -10582,6 +10582,366 @@
       "status": "rejected",
       "score": 5,
       "at": "2026-12-01T02:07:15+00:00"
+    },
+    "hn:50710048": {
+      "name": "I was hired by an AI agent to make a website",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:03:49+00:00"
+    },
+    "hn:50713247": {
+      "name": "How do independent engineers make a living from open-source work?",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:03:52+00:00"
+    },
+    "signal:195bcb745ecc0415": {
+      "name": "15 Single-Product Website Examples To Inspire Your Own",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:03:54+00:00"
+    },
+    "signal:fbea9eb013600d38": {
+      "name": "Security AI Agent Startup Rival Security Raises $10M Seed, Charges Only for Successful Runs",
+      "status": "alert_only",
+      "score": 7,
+      "at": "2026-12-01T14:04:07+00:00"
+    },
+    "signal:1ac5b592d3675376": {
+      "name": "Huma Qureshi enters beauty market with launch of premium cosmetics brand Riceē",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:04:11+00:00"
+    },
+    "signal:750cb70a4e127de8": {
+      "name": "Ойбек Шайхов вошёл в наблюдательный совет Ipoteka bank",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:04:13+00:00"
+    },
+    "job:1d141eca24dbae58": {
+      "name": "Staff Software Engineer, Frontend - hims &#038; hers",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:04:17+00:00"
+    },
+    "hn:50712127": {
+      "name": "AI Agent Infrastructure and Memory Compaction Specifications",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:04:20+00:00"
+    },
+    "signal:bfdb968cab8cf474": {
+      "name": "Президент РФ сменил посла в Таджикистане",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-12-01T14:04:22+00:00"
+    },
+    "job:afcf819345c778a7": {
+      "name": "Product Designer, Money - MetaMask",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:04:25+00:00"
+    },
+    "hn:50712136": {
+      "name": "What is up with OpenAI's macOS ChatGPT app transition?",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:04:28+00:00"
+    },
+    "signal:5d2ca5596d9b8f58": {
+      "name": "Customer discovery: как проверить бизнес-гипотезу до запуска продукта",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:04:31+00:00"
+    },
+    "signal:0d9d5c380efbc59a": {
+      "name": "Торгово-промышленная палата Кыргызстана открыла офис в Ташкенте",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:04:33+00:00"
+    },
+    "signal:acd1529718ecb49b": {
+      "name": "Best Shopify Development Agencies in 2027",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:04:36+00:00"
+    },
+    "signal:2910b41b52351f32": {
+      "name": "AWS Amplify Promises Sub-Minute App Launches at Scale",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:04:38+00:00"
+    },
+    "signal:8a3078f014b41115": {
+      "name": "Launch in under a minute, scale to millions with AWS Amplify",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:04:41+00:00"
+    },
+    "signal:79757c7b1189e46f": {
+      "name": "Предприниматели до эпохи стартапов: в Касимовском округе запустили новый туристический маршрут",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-12-01T14:04:43+00:00"
+    },
+    "signal:15821987af395875": {
+      "name": "Exclusive / AI browser startup Kernel raises $60M",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:04:48+00:00"
+    },
+    "signal:ab43d79c598fa8e6": {
+      "name": "Фонд спасения Арала привлек $ 170 млн грантов за время председательства Казахстана",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-12-01T14:04:51+00:00"
+    },
+    "signal:60f4b5bfd9497038": {
+      "name": "Таджикистан принял госбюджет-2027 с дефицитом 0,8% ВВП",
+      "status": "rejected",
+      "score": 0,
+      "at": "2026-12-01T14:04:54+00:00"
+    },
+    "signal:afbcb467ff7dcc82": {
+      "name": "16-річний латвієць залучив пів мільйона доларів на дешеві ракети зі штучним інтелектом",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:04:57+00:00"
+    },
+    "signal:f06a595925f86307": {
+      "name": "This startup says AI agents are tripping over each other. It raised $5.5 million from A16z to help them work together.",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:05:01+00:00"
+    },
+    "signal:383d8f6c53515ebd": {
+      "name": "Ambak raises $15M, with more than home loans on its to-do list",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:05+00:00"
+    },
+    "hn:50714903": {
+      "name": "HinMil",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:05:07+00:00"
+    },
+    "job:f6defee1e5a53a7f": {
+      "name": "Director of User Experience (UX) Research - Discord",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:05:11+00:00"
+    },
+    "signal:178d62a7430d9048": {
+      "name": "Australian finance software startup raises $2.7M seed round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:14+00:00"
+    },
+    "signal:fac906c5e7a63609": {
+      "name": "«Увидеть все»: что не так с фильмом об основательнице Theranos Элизабет Холмс",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:05:17+00:00"
+    },
+    "job:85ba74e8a37894db": {
+      "name": "Principal Design Program Manager, International Packaging - hims &#038; hers",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:05:19+00:00"
+    },
+    "signal:c9751508c410da8c": {
+      "name": "Alike raises $5.5 million to coordinate AI coding agents",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:05:23+00:00"
+    },
+    "signal:0fb8df4f2487261f": {
+      "name": "Как стартапам сочетать венчурный капитал и кредитное финансирование",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:05:25+00:00"
+    },
+    "signal:f4272d5de3ec75c7": {
+      "name": "Украинский оборонный стартап Pai Defence привлек $5 млн на развитие ИИ-систем",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:28+00:00"
+    },
+    "signal:e6aaedd54f0a89fb": {
+      "name": "«Мама, хочу поиграть с Ави!»: как стартап из Казани помогает в развитии 500 тысяч детей по всей России",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:05:31+00:00"
+    },
+    "job:810839d5a12ef7c8": {
+      "name": "Product Designer, Money - Consensys",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:05:35+00:00"
+    },
+    "signal:2ecb357f14c51f89": {
+      "name": "Startup App Developers (2026)",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:05:38+00:00"
+    },
+    "signal:b863399be375f54d": {
+      "name": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:42+00:00"
+    },
+    "signal:9f78e121f0af69d1": {
+      "name": "Read the pitch decks 19 startups disrupting social media and dating used to raise millions and ink deals.",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:05:45+00:00"
+    },
+    "signal:c47804c6c6e17e4e": {
+      "name": "Bengaluru's Soket AI Raises $27 Mn In Seed Round Led By IndiaAI Mission",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:49+00:00"
+    },
+    "signal:74c44442543a35e5": {
+      "name": "Exclusive: Bessemer leads $55M raise for radiology tech startup New Lantern",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:53+00:00"
+    },
+    "signal:a975623de1f53b4a": {
+      "name": "Away AI raises $1.1M seed to unlock India's offline travel inventory",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:05:56+00:00"
+    },
+    "signal:2c2e5613914fba7e": {
+      "name": "Swiss AI startup nextesy raises $10.4M from Swisscom Ventures to automate bookkeeping for SMEs",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:00+00:00"
+    },
+    "signal:a203813802538da9": {
+      "name": "Claude Code больше не работает в России? Чем заменить его для вайбкодинга и задач по проекту",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:03+00:00"
+    },
+    "job:3acc9dbeb10a4390": {
+      "name": "Principal Engineer, Developer Experience (DevEx) - AlphaSense",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-01T14:06:05+00:00"
+    },
+    "signal:f0b601cd1d471824": {
+      "name": "Restaurant App Developers (2026)",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:08+00:00"
+    },
+    "signal:8ac031d9adbfaa24": {
+      "name": "Israeli startups raise $940 million in November, bringing 2026 total to nearly $15 billion",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:11+00:00"
+    },
+    "signal:ae3f06bb9a39b726": {
+      "name": "Indian AI startup Ripik.ai raises $14m to expand factory platform",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:14+00:00"
+    },
+    "signal:64b5904103d65346": {
+      "name": "Reonic raises €40M to put AI agents to work for installers",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:19+00:00"
+    },
+    "signal:375f0ce0c3ef4f9e": {
+      "name": "Astrobase raises $75 mn series A funding led by Peak XV",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:23+00:00"
+    },
+    "signal:46e098f47f948bef": {
+      "name": "Northzone-backed Reonic raises over €40 million to scale its AI platform for renewable energy installers",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:26+00:00"
+    },
+    "signal:302aa1659151bcb7": {
+      "name": "India: Home loan startup Ambak raises $15m funding led by Z47, Quona",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:30+00:00"
+    },
+    "signal:7c8ac3d7a471fc40": {
+      "name": "Soket AI lands $27 million financing from India AI mission, Bajaj and others to scale AI research lab",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:33+00:00"
+    },
+    "signal:8dee02e3bf761e05": {
+      "name": "Reonic raises €40m Series B to supercharge green energy rollout with AI",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:37+00:00"
+    },
+    "signal:b47168c549905bad": {
+      "name": "Cloud Security Skills Every Modern Engineering Team Should Be Hiring For",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:39+00:00"
+    },
+    "signal:19938f52ab70c4bf": {
+      "name": "Soket AI raises $27 Mn seed round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:43+00:00"
+    },
+    "signal:7f68690221a2e5c6": {
+      "name": "SoketAI raises $27M in seed round led by govt’s IndiaAI Mission",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:46+00:00"
+    },
+    "signal:638c8bf190818c31": {
+      "name": "Former Mechanical Engineer Cameron LiButti Publishes an Engineer’s Definition of the Marketing Engineer Role",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:49+00:00"
+    },
+    "signal:0c40be4e999e764d": {
+      "name": "Indian travel startup Away AI raises $1.1m in seed round",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:53+00:00"
+    },
+    "signal:b5ce1d36c09a4da0": {
+      "name": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:06:56+00:00"
+    },
+    "signal:25fe2e1ba4bee7a0": {
+      "name": "What it really took us to raise a $10M seed in 2026",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-01T14:06:59+00:00"
+    },
+    "signal:3c4d6fe1bdf27998": {
+      "name": "Mechademy Raises $9.5M Series A Led by Silverton Partners to Bring Physics-Based AI to Power Generation",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-01T14:07:03+00:00"
+    },
+    "signal:d9e02e83530b6413": {
+      "name": "Vero Security Secures $11M Seed Funding to Pioneer AI Security Engineering Platform",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-01T14:07:07+00:00"
     }
   },
   "contacted_domains": [

@@ -754,8 +754,22 @@
         "instagram": "published:18000494934059283",
         "facebook": "published:1849912862800679"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "reel",
+      "id": "R74",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18111149611968752",
+        "facebook": "published:1624668852194241"
+      }
     }
   ],
   "reel_i": 4,
-  "ar02_i": 116
+  "ar02_i": 117
 }
