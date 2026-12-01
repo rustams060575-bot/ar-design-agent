@@ -1,12 +1,12 @@
 {
- "at": "2026-11-27T17:52:44+00:00",
+ "at": "2026-12-01T06:22:45+00:00",
  "instagram": {
   "account": {
    "id": "17841451601833501",
    "biography": "Immersive Digital Design & Flagship Web Engineering",
    "followers_count": 13,
    "follows_count": 155,
-   "media_count": 35,
+   "media_count": 43,
    "name": "AR Design",
    "username": "ar_design_agency",
    "website": "https://withardesign.com"
@@ -23,6 +23,139 @@
    ]
   },
   "media": [
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-01T02:01:41+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgY28yrBibB/",
+    "insights": {
+     "reach": 7,
+     "views": 8,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 1451
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-11-30T14:01:29+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/p/DgXkkqJnQQv/",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "follows": 0
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-30T02:01:19+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgWSHHkBIj7/",
+    "insights": {
+     "reach": 35,
+     "views": 35,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2928
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-29T14:01:21+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgU_uSgT08c/",
+    "insights": {
+     "reach": 15,
+     "views": 17,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5339
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-29T02:01:17+0000",
+    "like_count": 2,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgTtUcKzcRM/",
+    "insights": {
+     "reach": 199,
+     "views": 228,
+     "saved": 3,
+     "shares": 0,
+     "likes": 2,
+     "comments": 0,
+     "total_interactions": 5,
+     "ig_reels_avg_watch_time": 4585
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-28T14:01:18+0000",
+    "like_count": 1,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgSa6zgPruR/",
+    "insights": {
+     "reach": 8,
+     "views": 10,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "comments": 0,
+     "total_interactions": 1,
+     "ig_reels_avg_watch_time": 11594
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-11-28T02:01:27+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgRIiqFgU9O/",
+    "insights": {
+     "reach": 1,
+     "views": 1,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 9578
+    },
+    "public": "public (200)"
+   },
    {
     "media_product_type": "FEED",
     "media_type": "CAROUSEL_ALBUM",
@@ -50,14 +183,14 @@
     "comments_count": 0,
     "permalink": "https://www.instagram.com/reel/DgOjsYbgNN1/",
     "insights": {
-     "reach": 42,
-     "views": 48,
+     "reach": 44,
+     "views": 50,
      "saved": 0,
      "shares": 0,
      "likes": 0,
      "comments": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2563
+     "ig_reels_avg_watch_time": 2493
     },
     "public": "public (200)"
    },
@@ -269,139 +402,6 @@
      "ig_reels_avg_watch_time": 2928
     },
     "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-11-18T20:49:30+0000",
-    "like_count": 0,
-    "comments_count": 2,
-    "permalink": "https://www.instagram.com/reel/Df5ZqqNAP8j/",
-    "insights": {
-     "reach": 4,
-     "views": 5,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 2,
-     "total_interactions": 2,
-     "ig_reels_avg_watch_time": 5353
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-11-17T19:04:53+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/Df2o97lAAXm/",
-    "insights": {
-     "reach": 3,
-     "views": 3,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "follows": 0
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-11-16T22:33:16+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Df0b94mmS7u/",
-    "insights": {
-     "reach": 5,
-     "views": 6,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3918
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-11-16T17:24:40+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/Dfz4tGWgP7t/",
-    "insights": {
-     "reach": 1,
-     "views": 1,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "follows": 0
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-11-16T02:00:59+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DfyO9RtlVHD/",
-    "insights": {
-     "reach": 15,
-     "views": 16,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 1281
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-11-15T20:37:00+0000",
-    "like_count": 1,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/Dfxp60tFkV3/",
-    "insights": {
-     "reach": 8,
-     "views": 9,
-     "saved": 0,
-     "shares": 0,
-     "likes": 1,
-     "comments": 0,
-     "total_interactions": 1,
-     "follows": 0
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-11-15T14:01:16+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/Dfw8nKBGAmh/",
-    "insights": {
-     "reach": 5,
-     "views": 8,
-     "saved": 1,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 1,
-     "follows": 0
-    },
-    "public": "public (200)"
    }
   ],
   "account_reach_7d": {
@@ -413,7 +413,7 @@
      "title": "Охваченные аккаунты",
      "description": "Число уникальных аккаунтов, которые видели ваш контент хотя бы один раз, в том числе в объявлениях. К контенту относятся публикации, истории, видео Reels, обычные видео и прямые эфиры. Отличие охвата от показов заключается в том, что последние могут включать многократные просмотры контента одним и тем же аккаунтом. Эта метрика является приблизительной и находится в разработке.",
      "total_value": {
-      "value": 43
+      "value": 80
      }
     },
     {
@@ -423,13 +423,13 @@
      "title": "Просмотры",
      "description": "Число воспроизведений или показов вашего контента. К контенту относятся видео Reels, публикации, истории.",
      "total_value": {
-      "value": 49
+      "value": 90
      }
     }
    ],
    "paging": {
-    "previous": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1795456414&until=1795629214",
-    "next": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1795802016&until=1795974816"
+    "previous": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1795760608&until=1795933408",
+    "next": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1796106210&until=1796279010"
    }
   }
  },
@@ -438,8 +438,8 @@
    "name": "AR Design",
    "link": "https://www.facebook.com/1542301175627947",
    "website": "https://withardesign.com/",
-   "fan_count": 0,
-   "followers_count": 0,
+   "fan_count": 1,
+   "followers_count": 1,
    "is_published": true,
    "verification_status": "not_verified",
    "id": "1542301175627947"
