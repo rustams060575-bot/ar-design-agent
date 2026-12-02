@@ -768,6 +768,20 @@
         "instagram": "published:18111149611968752",
         "facebook": "published:1624668852194241"
       }
+    },
+    {
+      "date": "2026-12-01",
+      "time": "21:01",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "R15",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18127878386484175",
+        "facebook": "published:2235305690700405"
+      }
     }
   ],
   "reel_i": 4,
