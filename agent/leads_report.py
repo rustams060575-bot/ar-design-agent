@@ -62,6 +62,9 @@ def format_report(stats: dict, cfg: dict, label: str) -> list[str]:
 
 
 def run_if_due(cfg: dict, slot: str | None) -> None:
+    # Commercial reporting migrated to AR UNION CORE.
+    print("[leads] disabled: AR UNION commercial migration")
+    return
     rc = cfg["james"].get("leads_report", {})
     if not rc.get("enabled"):
         return
