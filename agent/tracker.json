@@ -11656,6 +11656,120 @@
       "status": "rejected",
       "score": 1,
       "at": "2026-12-02T14:06:58+00:00"
+    },
+    "hn:50738443": {
+      "name": "Shadcn Draw",
+      "status": "rejected",
+      "score": 3,
+      "at": "2026-12-03T02:10:37+00:00"
+    },
+    "job:2aae5ca3387a76e9": {
+      "name": "Web Designer: AI-Native (Mid or Senior) - ZoomInfo Technologies LLC",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-03T02:10:40+00:00"
+    },
+    "hn:50734479": {
+      "name": "Should kids today learn programming or jump to directing agents",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-03T02:10:43+00:00"
+    },
+    "hn:50737047": {
+      "name": "Sibuna a FOSS server for post-quantum cryptography for legacy systems",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-03T02:10:46+00:00"
+    },
+    "hn:50731729": {
+      "name": "A terminal simulator of free-trial abuse against a sample app",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-03T02:10:49+00:00"
+    },
+    "hn:50733471": {
+      "name": "What are some of your favorite AI unlocks?",
+      "status": "rejected",
+      "score": 1,
+      "at": "2026-12-03T02:10:51+00:00"
+    },
+    "hn:50735289": {
+      "name": "Sample-incident-response-agent, open-source AI agent from AWS CIRT",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-03T02:10:55+00:00"
+    },
+    "hn:50731471": {
+      "name": "Constellation, least-permissioned MCP for 100+ services",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-03T02:11:00+00:00"
+    },
+    "hn:50729962": {
+      "name": "200-line local Python harness to audit AI agent sandbox leaks",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-03T02:11:03+00:00"
+    },
+    "job:a4b4c13152c8f948": {
+      "name": "Sr. Product Designer - Measurement, Data, & AI - Pinterest",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-03T02:11:06+00:00"
+    },
+    "hn:50729170": {
+      "name": "ViewChat",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-03T02:11:10+00:00"
+    },
+    "hn:50731924": {
+      "name": "Pine",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-03T02:11:15+00:00"
+    },
+    "hn:50737766": {
+      "name": "Vibefield, a zooming user interface for LLMs",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-03T02:11:19+00:00"
+    },
+    "hn:50737612": {
+      "name": "Tierwyn",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-03T02:11:25+00:00"
+    },
+    "hn:50730416": {
+      "name": "Between Lovable and Claude Design: visually edit your (running) apps",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-03T02:11:30+00:00"
+    },
+    "hn:50729495": {
+      "name": "Every visit streams a new webpage",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-03T02:11:33+00:00"
+    },
+    "hn:50729507": {
+      "name": "Matron",
+      "status": "rejected",
+      "score": 3,
+      "at": "2026-12-03T02:11:38+00:00"
+    },
+    "hn:50729129": {
+      "name": "Keyfern",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-03T02:11:43+00:00"
+    },
+    "job:bb15d3364df458b8": {
+      "name": "Product Designer - Dropbox",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-03T02:11:48+00:00"
     }
   },
   "contacted_domains": [
