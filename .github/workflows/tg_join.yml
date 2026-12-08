@@ -17,6 +17,7 @@ permissions: {}
 
 jobs:
   queue:
+    if: ${{ vars.AUTOMATION_ENABLED != 'false' }}   # global kill switch: repo variable AUTOMATION_ENABLED=false stops every job
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:

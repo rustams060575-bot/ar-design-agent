@@ -3,10 +3,10 @@ name: Telegram lead monitor
 # Reads the chats from agent/tg_chats.json with a user account (Telethon) and sends Rustam a lead card with a reply draft.
 # Each run lasts ~9 minutes and the next one starts right after, so messages are handled within seconds, around the clock.
 # Private repositories have a monthly minutes quota: if this one is private, change the schedule to every 30 minutes.
+# 2026-12-08 owner decision: cloud lead monitoring is retired (AR UNION runs agent/tg_monitor_local.py locally, no paid LLM).
+# No schedule and no self-chaining any more: manual dispatch only, and the workflow itself stays disabled in GitHub.
 on:
-  schedule:
-    - cron: "17 * * * *"      # hourly safety net; a finished run queues the next one itself (see the last step)
-  workflow_dispatch:           # started by the bot ("найди заказы", /search) and by the daily Vercel cron
+  workflow_dispatch:           # manual only (the old Vercel 07:00 cron / bot /search dispatches fail while the workflow is disabled)
     inputs:
       discover:
         description: "true = search for new public chats right now and report a summary"
@@ -27,6 +27,7 @@ permissions:
 
 jobs:
   scan:
+    if: ${{ vars.AUTOMATION_ENABLED != 'false' }}   # global kill switch: repo variable AUTOMATION_ENABLED=false stops every job
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -72,16 +73,3 @@ jobs:
           path: agent/tg_state.json
           key: tg-state-${{ github.run_id }}
 
-      # GitHub throttles a "*/10" schedule to a few runs a day, which left gaps. A run that lasted a normal stretch queues the next one
-      # itself (the concurrency group makes it wait for this one to finish), so reading is continuous. A run that failed fast does not
-      # chain: no tight loop, the schedule above and the alert to the owner take over.
-      - name: Queue the next run
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          elapsed=$(( $(date +%s) - ${T0:-0} ))
-          echo "run lasted ${elapsed}s"
-          if [ "$elapsed" -ge 300 ]; then
-            gh workflow run tg_leads.yml --repo "$GITHUB_REPOSITORY" -f discover=false || echo "could not queue the next run"
-          fi

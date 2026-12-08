@@ -48,6 +48,7 @@ concurrency:
 
 jobs:
   hunt:
+    if: ${{ vars.AUTOMATION_ENABLED != 'false' }}   # global kill switch: repo variable AUTOMATION_ENABLED=false stops every job
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -95,6 +96,8 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           META_PUBLISH_LIVE: ${{ secrets.META_PUBLISH_LIVE }}
+          LLM_ENABLED: ${{ vars.LLM_ENABLED || 'true' }}                  # repo variable LLM_ENABLED=false: no Claude/OpenAI calls at all
+          LLM_MAX_CALLS_PER_RUN: ${{ vars.LLM_MAX_CALLS_PER_RUN || '20' }}  # weekly LinkedIn needs 1-2 calls
 
       - name: Persist state (prevents duplicate outreach, keeps drafts for the Send button)
         run: |

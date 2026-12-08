@@ -428,6 +428,8 @@
       }
     ],
     "weekly_strategy": {
+      "enabled": false,
+      "_disabled_reason": "2026-12-08 owner: lead strategy moved to AR UNION / JARVIS commercial; weekly keeps LinkedIn only. Rollback: true",
       "leads_target": "10 qualified US leads per week (EU only as a secondary pool), 3 sent outreach after approval, 5 LinkedIn connection notes a day"
     },
     "content": {
@@ -560,7 +562,8 @@
       "networking": "soft and expert: comment and connect first, no pitch in the first message, one useful observation, never mass-mail"
     },
     "engagement": {
-      "enabled": true,
+      "enabled": false,
+      "_paused_reason": "2026-12-08 owner: paused (Claude cost, Meta 400 on part of targets). Rollback: true",
       "mode": "drafts to telegram, owner posts by hand (instagram's api cannot comment on other accounts; bots cause shadow bans)",
       "targets": [
         "figma",

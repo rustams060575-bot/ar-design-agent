@@ -55,7 +55,9 @@ def available(cfg: dict) -> bool:
 
 _dead: set[str] = set()  # providers that failed with a billing / auth error in this run: not retried for every lead
 _calls = 0
-MAX_CALLS_PER_RUN = 260  # hard stop for runaway loops: 25 leads x (qualify + pitch) is the normal maximum
+# hard stop for runaway loops; the workflow sets LLM_MAX_CALLS_PER_RUN (repo variable) - 260 was the old lead-search maximum
+MAX_CALLS_PER_RUN = int(os.getenv("LLM_MAX_CALLS_PER_RUN") or 260)
+LLM_ENABLED = (os.getenv("LLM_ENABLED") or "true").strip().lower() not in ("0", "false", "off", "no")  # global LLM kill switch
 
 
 def complete(system: str, prompt: str, cfg: dict, max_tokens: int | None = None, model: str | None = None) -> str | None:
@@ -67,6 +69,9 @@ def complete(system: str, prompt: str, cfg: dict, max_tokens: int | None = None,
     if provider in ("auto", "openai") and os.getenv("OPENAI_API_KEY"):
         calls.append(_openai)
 
+    if not LLM_ENABLED:
+        print("[llm] disabled by LLM_ENABLED=false - using rules")
+        return None
     global _calls
     for call in calls:
         if call.__name__ in _dead:

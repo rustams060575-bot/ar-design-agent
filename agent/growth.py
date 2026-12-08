@@ -473,6 +473,10 @@ def run_linkedin(cfg: dict) -> int:
 
 def run_weekly(cfg: dict) -> int:
     """Monday 10:00 ET: lead strategy and linkedin drafts for the week. No reel concepts: the owner makes the reels (content-hub/ar02)."""
-    rc = run_strategy(cfg)
+    rc = 0
+    if cfg["james"].get("weekly_strategy", {}).get("enabled", False):  # 2026-12-08: lead strategy now lives in AR UNION / JARVIS
+        rc = run_strategy(cfg)
+    else:
+        print("[strategy] skipped: lead strategy moved to AR UNION (james.weekly_strategy.enabled=false)")
     rc |= run_linkedin(cfg)
     return rc
