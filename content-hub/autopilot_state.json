@@ -978,6 +978,20 @@
         "instagram": "published:18141307219655249",
         "facebook": "published:1162489136173410"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "post",
+      "id": "C15",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18104881595530733",
+        "facebook": "published:1542301175627947_122118752577535097"
+      }
     }
   ],
   "reel_i": 4,
