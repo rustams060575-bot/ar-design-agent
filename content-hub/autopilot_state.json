@@ -964,6 +964,20 @@
         "instagram": "published:18118493597172546",
         "facebook": "published:4299212687045637"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "time": "21:01",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "R29",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18141307219655249",
+        "facebook": "published:1162489136173410"
+      }
     }
   ],
   "reel_i": 4,
