@@ -992,6 +992,20 @@
         "instagram": "published:18104881595530733",
         "facebook": "published:1542301175627947_122118752577535097"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "time": "21:00",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "R30",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18039126506903523",
+        "facebook": "published:4790776451181135"
+      }
     }
   ],
   "reel_i": 4,
