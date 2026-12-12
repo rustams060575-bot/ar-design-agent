@@ -1062,8 +1062,22 @@
         "instagram": "published:17895039405620368",
         "facebook": "published:922726544196395"
       }
+    },
+    {
+      "date": "2026-12-12",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "reel",
+      "id": "R85",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:17921635638521617",
+        "facebook": "published:1626532015463630"
+      }
     }
   ],
   "reel_i": 4,
-  "ar02_i": 126
+  "ar02_i": 128
 }
