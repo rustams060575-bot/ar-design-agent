@@ -13,6 +13,8 @@
 
 const crypto = require("crypto");
 const env = require("./_lib/env");
+const watch = require("./_lib/watch");
+const { queueStore } = require("./_lib/ar_director");
 
 function cronKey(token) {
   return token ? crypto.createHmac("sha256", token).update("cron-trigger").digest("base64url").slice(0, 32) : "";
@@ -29,6 +31,17 @@ module.exports = async function handler(req, res) {
   const secret = env.get("CRON_SECRET");
   const viaVercelCron = !!(secret && bearer && same(secret, bearer));
   if (!viaVercelCron && (!given || !accepted.some((k) => same(k, given)))) return res.status(401).end();
+
+  // ?action=watch: check the local engine (offline / command not executed). The answer carries no details.
+  if (String((req.query && req.query.action) || "") === "watch") {
+    try {
+      await watch.run({ store: queueStore() });
+      return res.status(200).json({ ok: true });
+    } catch (err) {
+      console.error("watch:", err && err.message);
+      return res.status(502).json({ ok: false });
+    }
+  }
 
   // ?action=autopilot publishes the next ar02 queue item (09:00 carousel / 21:00 reel America/New_York); ?action=strategy|content starts the weekly james jobs; anything else (or nothing) is the normal lead search.
   const action = ["strategy", "content", "publish", "autopilot"].includes(String((req.query && req.query.action) || "")) ? req.query.action : "search";

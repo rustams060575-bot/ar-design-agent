@@ -1,0 +1,37 @@
+name: watch
+on:
+  schedule:
+    - cron: "*/10 * * * *"    # baseline only: GitHub delays scheduled runs
+  workflow_dispatch:          # armed per queued command by api/_lib/watch.js
+    inputs:
+      delay:
+        description: "seconds to wait before the check"
+        default: "0"
+permissions: {}
+jobs:
+  check:
+    if: ${{ vars.AUTOMATION_ENABLED != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DELAY: ${{ inputs.delay }}
+        run: |
+          python3 - <<'PY'
+          # Public log: print only the status, never the URL, the key or any result.
+          import base64, hashlib, hmac, os, sys, time, urllib.error, urllib.request
+          time.sleep(min(int(os.environ.get("DELAY") or 0), 900))
+          key = base64.urlsafe_b64encode(hmac.new(os.environ["TOKEN"].strip().encode(), b"cron-trigger", hashlib.sha256).digest()).decode().rstrip("=")[:32]
+          for attempt in range(3):
+              try:
+                  with urllib.request.urlopen("https://ar-design-agent.vercel.app/api/cron?action=watch&key=" + key, timeout=30) as r:
+                      print("status", r.status)
+                      sys.exit(0)
+              except urllib.error.HTTPError as e:
+                  print("status", e.code)
+              except Exception as e:
+                  print("error", type(e).__name__)
+              time.sleep(20)
+          sys.exit(1)
+          PY

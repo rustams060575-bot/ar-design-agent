@@ -12,6 +12,7 @@ const crypto = require("crypto");
 const env = require("./env");
 const { createStore } = require("./store");
 const nl = require("./ar_nl");
+const watch = require("./watch");
 
 const PATH = "director_queue.json";
 const MAX_TEXT = 3500;
@@ -126,6 +127,7 @@ async function handleOwnerMessage(message, { tg, updateId }) {
       return { id, worker: doc.worker };
     }, `director: prod ${cmd.name} [skip ci]`);
     if (result.dup) return done(`↩️ Команда уже получена: #${result.dup}`);
+    await watch.arm();
     const mins = age(result.worker && result.worker.last_seen);
     return done(`📥 /${cmd.name} → локальное производство (#${result.id}). Ответ движка придёт в течение ~30 с.` +
                 (mins === null || mins > 10 ? "\n⚠️ Локальный движок сейчас не на связи — команда выполнится при подключении." : ""));
@@ -143,6 +145,7 @@ async function handleOwnerMessage(message, { tg, updateId }) {
     return { id, worker: doc.worker };
   }, "director: new request [skip ci]");
   if (result.dup) return done(`↩️ Такая заявка уже в работе: #${result.dup}`);
+  await watch.arm();
   const mins = age(result.worker && result.worker.last_seen);
   const offline = mins === null || mins > 10;
   const nogpu = cmd.name === "preview" || cmd.name === "report";
@@ -226,6 +229,7 @@ async function nlExecute(store, action, { message, dedup, withStatus }) {
     return { id, worker: doc.worker };
   }, `director: nl ${action} [skip ci]`);
   if (result.dup) return "Эту команду я уже выполнил — повторно не запускаю.";
+  if (result.id) await watch.arm();
   const mins = age(result.worker && result.worker.last_seen);
   const offline = mins === null || mins > 10 ? "\n⚠️ Локальный движок сейчас не на связи — выполнится, как только он подключится." : "";
   const p = doc0.production || {};
@@ -287,4 +291,4 @@ async function handleNaturalCallback(cb, m, { tg }) {
   return true;
 }
 
-module.exports = { handleOwnerMessage, handleCallback, handleNatural, parse, statusText, HELP };
+module.exports = { queueStore, handleOwnerMessage, handleCallback, handleNatural, parse, statusText, HELP };
