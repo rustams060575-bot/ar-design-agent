@@ -1048,6 +1048,20 @@
         "instagram": "published:18028392038925992",
         "facebook": "published:1542301175627947_122119344117535097"
       }
+    },
+    {
+      "date": "2026-12-11",
+      "time": "21:01",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "R32",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:17895039405620368",
+        "facebook": "published:922726544196395"
+      }
     }
   ],
   "reel_i": 4,
