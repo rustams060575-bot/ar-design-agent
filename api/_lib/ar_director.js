@@ -253,7 +253,19 @@ async function handleNatural(message, text, opts) {
   catch (err) { console.error("ar_director natural:", err && err.message); return false; }
 }
 
+// Shared AR UNION board (owner 21.12): the local engine writes a short digest into the private queue.
+const BOARD_ASK = /общ\S* доск|что (по|с) (задач|поручени)|какие (задачи|поручения)|статус (задач|поручени)|что нового в студии|что (сейчас )?в работе/i;
+
 async function naturalImpl(message, text, { tg, updateId, spoken = false }) {
+  if (BOARD_ASK.test(String(text || ""))) {
+    const queue = queueStore();
+    const board = queue.enabled ? (await queue.read()).board : "";
+    if (board) {
+      await tg("sendMessage", { chat_id: message.chat.id, text: String(board).slice(0, 4000), disable_web_page_preview: true,
+                                reply_to_message_id: message.message_id, allow_sending_without_reply: true });
+      return true;
+    }
+  }
   const c = nl.classify(text);
   if (!c.intents.length || c.words > 25) return false;
   const store = queueStore();
