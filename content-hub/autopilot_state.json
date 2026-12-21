@@ -1314,6 +1314,20 @@
         "instagram": "published:18129757205316130",
         "facebook": "published:3951650311656351"
       }
+    },
+    {
+      "date": "2026-12-21",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "post",
+      "id": "C17",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18664914103037468",
+        "facebook": "published:1542301175627947_122121945405535097"
+      }
     }
   ],
   "reel_i": 4,
