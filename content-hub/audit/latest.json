@@ -1,12 +1,12 @@
 {
- "at": "2026-12-15T12:23:47+00:00",
+ "at": "2026-12-21T22:48:50+00:00",
  "instagram": {
   "account": {
    "id": "17841451601833501",
    "biography": "Premium web & digital design studio\nUI/UX · 3D · Motion · AI video & ads\nAlicante, Spain → worldwide\nStart a project ↓",
    "followers_count": 15,
    "follows_count": 155,
-   "media_count": 74,
+   "media_count": 90,
    "name": "AR Design",
    "username": "ar_design_agency",
    "website": "https://withardesign.com/?utm_source=instagram&utm_medium=organic&utm_campaign=profile"
@@ -26,19 +26,285 @@
    {
     "media_product_type": "REELS",
     "media_type": "VIDEO",
-    "timestamp": "2026-12-15T02:02:10+0000",
+    "timestamp": "2026-12-21T19:04:13+0000",
     "like_count": 0,
     "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Dg86IqEhEMf/",
+    "permalink": "https://www.instagram.com/reel/DhOL5IzTs72/",
     "insights": {
      "reach": 4,
-     "views": 4,
+     "views": 5,
      "saved": 0,
      "shares": 0,
      "likes": 0,
      "comments": 0,
      "total_interactions": 0,
-     "ig_reels_avg_watch_time": 2294
+     "ig_reels_avg_watch_time": 4071
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-21T14:02:19+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/p/DhNpWVpD-Oq/",
+    "insights": {
+     "reach": 1,
+     "views": 1,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "follows": 0
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-21T02:01:29+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhMW07NSRjA/",
+    "insights": {
+     "reach": 3,
+     "views": 3,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2364
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-20T14:01:48+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhLEd1oMkyu/",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 14204
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-20T02:02:03+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhJyGDyNUo9/",
+    "insights": {
+     "reach": 1,
+     "views": 2,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 3685
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-19T14:01:32+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhIfo8GTvtO/",
+    "insights": {
+     "reach": 20,
+     "views": 22,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2444
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-19T02:02:06+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhHNTl0PoRk/",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5588
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "FEED",
+    "media_type": "CAROUSEL_ALBUM",
+    "timestamp": "2026-12-18T14:01:42+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/p/DhF655dICKU/",
+    "insights": {
+     "reach": 1,
+     "views": 2,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "follows": 0
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-18T02:01:28+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhEocJzQVoq/",
+    "insights": {
+     "reach": 0,
+     "views": 0,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5301
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-17T14:01:33+0000",
+    "like_count": 1,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhDWDHKMKAe/",
+    "insights": {
+     "reach": 104,
+     "views": 121,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "comments": 0,
+     "total_interactions": 1,
+     "ig_reels_avg_watch_time": 4713
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-17T02:02:28+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhCDww-I3HJ/",
+    "insights": {
+     "reach": 3,
+     "views": 3,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 1263
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-16T14:01:50+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhAxSY4hE5B/",
+    "insights": {
+     "reach": 1,
+     "views": 1,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2640
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-16T02:01:31+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg_e4FwtVN3/",
+    "insights": {
+     "reach": 2,
+     "views": 2,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2103
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-15T14:01:50+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg-MfyTOepH/",
+    "insights": {
+     "reach": 0,
+     "views": 1,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 17921
+    },
+    "public": "public (200)"
+   },
+   {
+    "media_product_type": "REELS",
+    "media_type": "VIDEO",
+    "timestamp": "2026-12-15T02:02:10+0000",
+    "like_count": 0,
+    "comments_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg86IqEhEMf/",
+    "insights": {
+     "reach": 5,
+     "views": 5,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "comments": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 2033
     },
     "public": "public (200)"
    },
@@ -136,272 +402,6 @@
      "ig_reels_avg_watch_time": 5667
     },
     "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-12T02:01:56+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Dg1LuP5h3-N/",
-    "insights": {
-     "reach": 8,
-     "views": 8,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 1519
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-12-11T14:01:55+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/Dgz5XeVDHB8/",
-    "insights": {
-     "reach": 0,
-     "views": 0,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "follows": 0
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-11T02:02:02+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Dgym9Ebharg/",
-    "insights": {
-     "reach": 1,
-     "views": 1,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 678
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-10T14:01:45+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgxUgctw1Zf/",
-    "insights": {
-     "reach": 3,
-     "views": 4,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3864
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-10T02:01:27+0000",
-    "like_count": 1,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgwCE9qh19V/",
-    "insights": {
-     "reach": 133,
-     "views": 142,
-     "saved": 0,
-     "shares": 0,
-     "likes": 1,
-     "comments": 0,
-     "total_interactions": 1,
-     "ig_reels_avg_watch_time": 2921
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "FEED",
-    "media_type": "CAROUSEL_ALBUM",
-    "timestamp": "2026-12-09T14:01:41+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/p/DguvwITjfuZ/",
-    "insights": {
-     "reach": 0,
-     "views": 0,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "follows": 0
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-09T02:02:11+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgtdXCPzCCT/",
-    "insights": {
-     "reach": 4,
-     "views": 4,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3980
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-08T14:01:36+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgsK551gdX9/",
-    "insights": {
-     "reach": 6,
-     "views": 7,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3756
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-08T02:01:29+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Dgq4fgYTG2G/",
-    "insights": {
-     "reach": 2,
-     "views": 2,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 10470
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-07T14:01:45+0000",
-    "like_count": 2,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgpmINOOjgh/",
-    "insights": {
-     "reach": 8,
-     "views": 9,
-     "saved": 0,
-     "shares": 0,
-     "likes": 2,
-     "comments": 0,
-     "total_interactions": 2,
-     "ig_reels_avg_watch_time": 6181
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-07T02:01:22+0000",
-    "like_count": 2,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgoTsDbBmVW/",
-    "insights": {
-     "reach": 98,
-     "views": 115,
-     "saved": 1,
-     "shares": 0,
-     "likes": 2,
-     "comments": 0,
-     "total_interactions": 3,
-     "ig_reels_avg_watch_time": 3222
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-06T14:02:26+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgnBZ3phg30/",
-    "insights": {
-     "reach": 2,
-     "views": 3,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 5581
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-06T02:01:34+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/Dglu5iYi7Xb/",
-    "insights": {
-     "reach": 105,
-     "views": 110,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 1630
-    },
-    "public": "public (200)"
-   },
-   {
-    "media_product_type": "REELS",
-    "media_type": "VIDEO",
-    "timestamp": "2026-12-05T14:01:26+0000",
-    "like_count": 0,
-    "comments_count": 0,
-    "permalink": "https://www.instagram.com/reel/DgkcfXtC4Ho/",
-    "insights": {
-     "reach": 3,
-     "views": 3,
-     "saved": 0,
-     "shares": 0,
-     "likes": 0,
-     "comments": 0,
-     "total_interactions": 0,
-     "ig_reels_avg_watch_time": 3214
-    },
-    "public": "public (200)"
    }
   ],
   "account_reach_7d": {
@@ -413,7 +413,7 @@
      "title": "Охваченные аккаунты",
      "description": "Число уникальных аккаунтов, которые видели ваш контент хотя бы один раз, в том числе в объявлениях. К контенту относятся публикации, истории, видео Reels, обычные видео и прямые эфиры. Отличие охвата от показов заключается в том, что последние могут включать многократные просмотры контента одним и тем же аккаунтом. Эта метрика является приблизительной и находится в разработке.",
      "total_value": {
-      "value": 42
+      "value": 28
      }
     },
     {
@@ -423,13 +423,13 @@
      "title": "Просмотры",
      "description": "Число воспроизведений или показов вашего контента. К контенту относятся видео Reels, публикации, истории.",
      "total_value": {
-      "value": 46
+      "value": 31
      }
     }
    ],
    "paging": {
-    "previous": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1796991880&until=1797164680",
-    "next": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1797337482&until=1797510282"
+    "previous": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1797547765&until=1797720565",
+    "next": "https://graph.facebook.com/v27.0/17841451601833501/insights?metric=reach%2Cviews&period=day&metric_type=total_value&access_token=***&since=1797893367&until=1798066167"
    }
   }
  },
