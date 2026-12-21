@@ -263,6 +263,9 @@ async function naturalImpl(message, text, { tg, updateId, spoken = false }) {
     if (board) {
       await tg("sendMessage", { chat_id: message.chat.id, text: String(board).slice(0, 4000), disable_web_page_preview: true,
                                 reply_to_message_id: message.message_id, allow_sending_without_reply: true });
+      // Delivery proof for the shared board test: James really read and answered this event.
+      const probe = (String(board).match(/ARU-E2E8-\d{8}-\d{2}/) || [])[0];
+      if (probe) await queue.update((d) => { d.board_ack = probe; }, "director: board read [skip ci]");
       return true;
     }
   }
