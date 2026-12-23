@@ -224,8 +224,18 @@ async function onMemoryCommand(chat, cmd) {
 
 // opts.voice: the user spoke, so the answer is voice only. opts.replyTo: message id the voice answer replies to.
 // opts.trace collects step timings / the outcome for the Server-Timing and x-voice-result response headers.
+// Owner's decision, 2026-12-23: the free-form assistant called a paid model, so it is off and nothing replaces it.
+// Commands, production control and monitoring are handled before onChat and do not depend on this switch.
+const OWNER_AI_CHAT = false;
+const CHAT_OFF_TEXT = "💬 Свободный диалог с ИИ отключён, чтобы не тратить деньги. Команды, статус и управление производством работают: /help покажет список.";
+
 async function onChat(msg, updateId, opts = {}) {
   const chat = msg.chat.id;
+  if (!OWNER_AI_CHAT) {
+    if (opts.trace) opts.trace.result = "chat-off";
+    const heard = opts.voice ? `🎙 «${String(msg.text || "").slice(0, 200)}»\n\n` : ""; // a misheard command must be visible
+    return tg("sendMessage", { chat_id: chat, text: heard + CHAT_OFF_TEXT });
+  }
   const text = (msg.text || "").trim().slice(0, MAX_CHAT_CHARS); // hard input cap: a pasted wall of text cannot blow up the prompt
   if (!env.get("ANTHROPIC_API_KEY")) {
     return tg("sendMessage", { chat_id: chat, text: "💬 Для диалога нужен ANTHROPIC_API_KEY в настройках Vercel (Environment Variables)." });
