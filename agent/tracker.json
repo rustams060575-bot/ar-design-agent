@@ -11770,6 +11770,114 @@
       "status": "rejected",
       "score": 6,
       "at": "2026-12-03T02:11:48+00:00"
+    },
+    "hn:51014124": {
+      "name": "Truediff",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-23T16:27:36+00:00"
+    },
+    "hn:51023703": {
+      "name": "Phil, AI Agents for Android Phones",
+      "status": "alert_only",
+      "score": 8,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51012583": {
+      "name": "Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+      "status": "rejected",
+      "score": 6,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51008079": {
+      "name": "Manager for Harness: Super Agent vs. Deterministic Server?",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51010177": {
+      "name": "Execution Tracing for Agents",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:50998191": {
+      "name": "What are criminals using for AI hacking?",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51024113": {
+      "name": "Which chips do AI agents pick?",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:50982371": {
+      "name": "Let the Agent Work",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51009979": {
+      "name": "Office Kit, open source SDKs to read, render, and edit Office files",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:50951233": {
+      "name": "PRs Are Miserable Now",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-23T16:27:37+00:00"
+    },
+    "hn:51025096": {
+      "name": "Gametape",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:50975186": {
+      "name": "LivenDB: The database for data in motion – built for people and AI agents",
+      "status": "rejected",
+      "score": 2,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51025071": {
+      "name": "PhantomEnvironments",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51023746": {
+      "name": "TokenMire",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51023536": {
+      "name": "Freefall for Windows",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51023533": {
+      "name": "Freefall for Windows",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51011577": {
+      "name": "YtimesY",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:38+00:00"
+    },
+    "hn:51011099": {
+      "name": "Knobs",
+      "status": "rejected",
+      "score": 5,
+      "at": "2026-12-23T16:27:39+00:00"
     }
   },
   "contacted_domains": [
