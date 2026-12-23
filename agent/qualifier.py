@@ -181,7 +181,7 @@ def _heuristic(lead: dict, min_score: int) -> dict:
         "relevant": relevant, "score": score, "intent": intent, "need_type": need,
         "urgency": "urgent" if URGENT.search(text) else "unknown",
         "language": langs.detect_language(text, lead.get("lang_hint")),
-        "summary_ru": "Автоперевод недоступен (не задан ANTHROPIC_API_KEY). Оригинал: " + (lead.get("summary") or lead["name"])[:220],
+        "summary_ru": "Отбор по правилам, без ИИ и перевода. Оригинал: " + (lead.get("summary") or lead["name"])[:220],
         "pain_ru": "Определено правилами без ИИ - уточните запрос по тексту поста.",
         "pain_en": (lead.get("summary") or lead["name"])[:200],
         "why_ru": [f"Совпадения по ключевым словам и сигналам: {hits}", "Оценка выставлена простым правилом без ИИ - проверьте вручную"],

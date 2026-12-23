@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 load_dotenv(ROOT / ".env")
 
+import llm  # noqa: E402
 from email_sender import EMAIL_RE, send_email  # noqa: E402
 from pitch_writer import write_pitch  # noqa: E402
 from qualifier import is_noise, qualify  # noqa: E402
@@ -501,6 +502,7 @@ def site_blurb(website: str, timeout: int) -> str:
 # ---------------------------------------------------------------- pipeline: search
 
 def run_search(cfg: dict, query: str | None = None, quiet: bool = False) -> dict:
+    llm.LLM_ENABLED = False  # owner 2026-12-23: HOLD on paid models in lead search; the built-in rules and pitch templates work instead
     tracker = load_tracker()
     pending = load_json(PENDING_PATH, {})
     timeout = cfg["limits"]["request_timeout"]
