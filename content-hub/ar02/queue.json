@@ -1492,7 +1492,7 @@
     "order": 72,
     "caption_ig": "Happy New Year from the AR Design studio. Thank you for being here early.\n\nSend this to someone starting something new in 2027.\n\n#HappyNewYear #NewYear2027 #CreativeStudio #DigitalArt #ARDesign",
     "caption_fb": "Happy New Year from the AR Design studio. Thank you for being here early.\n\nSend this to someone starting something new in 2027.",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "kind": "reel",
@@ -1769,6 +1769,20 @@
     "caption_ig": "A four-step website reset for the new year. Save it for your first work day of 2027.\n\n#WebDesign #SmallBusiness #UXDesign #WebsiteTips #ARDesign",
     "caption_fb": "A four-step website reset for the new year. Save it for your first work day of 2027.",
     "date": "2026-12-30"
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/SD01/SD01_someday-new-year.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/SD01/SD01_someday-new-year.mp4"
+    ],
+    "id": "SD01",
+    "order": 131,
+    "date": "2026-12-31",
+    "caption_ig": "Someday.\n\nHold on to hope. Hold on to each other.\n\nHappy New Year from AR Design.\nwithardesign.com\n\nAI-generated short film.\n\n#HappyNewYear #Hope #ShortFilm #AIFilm #Humanity",
+    "caption_fb": "Someday. A short film about hope: hold on to hope, hold on to each other.\n\nHappy New Year from AR Design! withardesign.com\n\nAI-generated short film."
   },
   {
     "kind": "reel",
