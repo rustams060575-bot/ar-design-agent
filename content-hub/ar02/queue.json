@@ -1825,7 +1825,9 @@
     "order": 131,
     "date": "2026-12-31",
     "caption_ig": "Someday.\n\nHold on to hope. Hold on to each other.\n\nHappy New Year from AR Design.\nwithardesign.com\n\nAI-generated short film.\n\n#HappyNewYear #Hope #ShortFilm #AIFilm #Humanity",
-    "caption_fb": "Someday. A short film about hope: hold on to hope, hold on to each other.\n\nHappy New Year from AR Design! withardesign.com\n\nAI-generated short film."
+    "caption_fb": "Someday. A short film about hope: hold on to hope, hold on to each other.\n\nHappy New Year from AR Design! withardesign.com\n\nAI-generated short film.",
+    "hold": true,
+    "hold_reason": "film: owner 2026-12-24 no films before the presentation; confirm before release"
   },
   {
     "kind": "reel",
@@ -2340,5 +2342,47 @@
     "date": "2026-12-14",
     "caption_ig": "Same product. Different perceived value.\n\nYour offer may already be premium. Your website might not be saying so.\n\nWe design flagship websites, UI/UX, 3D, motion and AI video for brands that refuse to look ordinary.\n\nDM \"TEARDOWN\" and we will show you where your homepage loses value.\nwithardesign.com\n\nAI concept.\n\n#WebDesign #BrandDesign #UIUXDesign #LuxuryBranding #DesignStudio",
     "caption_fb": "Same product. Different perceived value.\n\nMost premium businesses do not have a product problem. They have a perception problem: a website and visual identity that make a strong offer look cheaper than it is.\n\nAR Design builds flagship websites, UI/UX, 3D, motion and AI video for ambitious brands in the US, UK, Europe and the UAE.\n\nMessage us \"TEARDOWN\" for a first look at where your homepage loses value, or visit withardesign.com.\n\nAI concept."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/TLA03/TLA03_never-too-late.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/TLA03/TLA03_never-too-late.mp4"
+    ],
+    "id": "TLA03",
+    "order": 132,
+    "date": "2026-12-26",
+    "caption_ig": "Some days everything falls apart. Then you pick up one small piece and begin again.\n\nThe Little Architect, a short story by AR Design.\nWould you watch more of this little world? Tell us in the comments.\n\nAI-generated film.\n\n#AnimatedFilm #AIFilm #ChristmasStory #Motion #DesignStudio",
+    "caption_fb": "Some days everything falls apart. Then you pick up one small piece and begin again. The Little Architect, a short story by AR Design. Would you watch more of this little world? Tell us in the comments.\n\nAI-generated film."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/TLA02/TLA02_little-architect-builds.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/TLA02/TLA02_little-architect-builds.mp4"
+    ],
+    "id": "TLA02",
+    "order": 133,
+    "date": "2026-12-28",
+    "caption_ig": "Every great city starts as a sketch and one small, patient hand.\n\nThe Little Architect builds his village, piece by piece. Which detail is your favorite?\n\nAI-generated film by AR Design.\n\n#AnimatedFilm #AIFilm #ChristmasStory #Motion #DesignStudio",
+    "caption_fb": "Every great city starts as a sketch and one small, patient hand. The Little Architect builds his village, piece by piece. Which detail is your favorite?\n\nAI-generated film by AR Design."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/TLA04/TLA04_the-little-ones.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/TLA04/TLA04_the-little-ones.mp4"
+    ],
+    "id": "TLA04",
+    "order": 134,
+    "date": "2026-12-29",
+    "caption_ig": "Sometimes, that's where the magic begins.\n\nThe Little Architect and the ones who came to watch it glow. Send this to someone who believes in small beginnings.\n\nAI-generated film by AR Design.\n\n#AnimatedFilm #AIFilm #ChristmasStory #Motion #DesignStudio",
+    "caption_fb": "Sometimes, that's where the magic begins. The Little Architect and the ones who came to watch it glow. Share it with someone who believes in small beginnings.\n\nAI-generated film by AR Design."
   }
 ]
