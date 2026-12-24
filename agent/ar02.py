@@ -29,13 +29,13 @@ REPO = Path(__file__).resolve().parent.parent
 QUEUE = REPO / "content-hub" / "ar02" / "queue.json"
 TZ = "America/New_York"
 SLOT_KIND = {"morning": "carousel", "evening": "reel"}
-CAROUSEL_DAYS = {0, 2, 4}  # Mon/Wed/Fri mornings = carousel; other mornings = reel (audit 2026-11-27: reels reach non-followers, carousels barely do)
+CAROUSEL_DAYS = {2, 5}  # owner 2026-12-24: ONE reel a day (evening slot); the morning slot runs only Wed/Sat with a carousel (max 2 a week); other mornings publish nothing
 
 
 def slot_kind(slot: str, day=None) -> str | None:
     """Kind wanted for a slot on a New York date: evening = reel; morning = carousel on CAROUSEL_DAYS, otherwise reel."""
     if slot == "morning" and day is not None and day.weekday() not in CAROUSEL_DAYS:
-        return "reel"
+        return "skip"
     return SLOT_KIND.get(slot)
 
 
@@ -55,7 +55,10 @@ def next_item(queue: list, state: dict, slot: str, kind: str | None = None, day=
     """Next unpublished queue item for the slot: carousel in the morning, reel in the evening, any kind for a manual run
     (a manual run may name the kind: SEARCH_QUERY "now carousel" / "now reel")."""
     done = {e.get("id") for e in state.get("log", []) if e.get("source") == "ar02" and e.get("ok")}
+    queue = [q for q in queue if not q.get("hold")]  # "hold": true = kept in the file, never published (duplicate topic / owner hold)
     want = slot_kind(slot, day) or kind
+    if want == "skip":
+        return None, None
     iso = day.isoformat() if day is not None else None
     # an item may carry "date" (YYYY-MM-DD): it waits until that day, and on that day it takes the slot first (holiday posts)
     open_ = [(i, q) for i, q in enumerate(queue) if q["id"] not in done and not (iso and q.get("date") and q["date"] > iso)]
@@ -76,11 +79,13 @@ def runway(queue: list, state: dict, day) -> tuple[str, int, int]:
     from datetime import timedelta
     log = list(state.get("log", []))
     done = {e.get("id") for e in log if e.get("source") == "ar02" and e.get("ok")}
-    left = [q for q in queue if q["id"] not in done]
+    left = [q for q in queue if q["id"] not in done and not q.get("hold")]
     last, d = None, day
     for _ in range(400):
         d = d + timedelta(days=1)
         for slot in ("morning", "evening"):
+            if slot_kind(slot, d) == "skip":
+                continue
             _, q = next_item(queue, {"log": log}, slot, None, d)
             if q is None:
                 return (last or "—"), sum(x["kind"] == "reel" for x in left), sum(x["kind"] == "carousel" for x in left)
@@ -142,6 +147,9 @@ def run(cfg: dict, now: datetime | None = None, force: bool | None = None) -> in
     queue = json.loads(QUEUE.read_text(encoding="utf-8"))
     if any(e.get("date") == today and e.get("slot") == slot and e.get("ok") and e.get("source") == "ar02" for e in state["log"]):
         print(f"[ar02] {today} {slot}: already published, nothing to do")
+        return 0
+    if slot_kind(slot, et.date()) == "skip":
+        print(f"[ar02] {today} {slot}: no carousel day (Wed/Sat only), nothing to do")
         return 0
     i, q = next_item(queue, state, slot, manual_kind if slot == "manual" else None, et.date())
     if q is None:

@@ -1338,7 +1338,9 @@
     "order": 66,
     "caption_ig": "Happy holidays from the AR Design studio. Thank you for following our work this year.\n\nSend this to someone you want to thank.\n\n#HappyHolidays #CreativeStudio #DigitalArt #ARDesign #MotionDesign",
     "caption_fb": "Happy holidays from the AR Design studio. Thank you for following our work this year.\n\nSend this to someone you want to thank.",
-    "date": "2026-12-25"
+    "date": "2026-12-25",
+    "hold": true,
+    "hold_reason": "duplicate topic (owner 2026-12-24: remove duplicates)"
   },
   {
     "kind": "carousel",
@@ -1414,8 +1416,7 @@
     "id": "C42",
     "order": 69,
     "caption_ig": "Our view on where small business websites are heading in 2027. Opinion, not statistics.\n\nWhich one will you try first?\n\n#WebDesignTrends #WebDesign2027 #UXDesign #SmallBusiness #ARDesign",
-    "caption_fb": "Our view on where small business websites are heading in 2027. Opinion, not statistics.\n\nWhich one will you try first?",
-    "date": "2026-12-28"
+    "caption_fb": "Our view on where small business websites are heading in 2027. Opinion, not statistics.\n\nWhich one will you try first?"
   },
   {
     "kind": "carousel",
@@ -1492,7 +1493,9 @@
     "order": 72,
     "caption_ig": "Happy New Year from the AR Design studio. Thank you for being here early.\n\nSend this to someone starting something new in 2027.\n\n#HappyNewYear #NewYear2027 #CreativeStudio #DigitalArt #ARDesign",
     "caption_fb": "Happy New Year from the AR Design studio. Thank you for being here early.\n\nSend this to someone starting something new in 2027.",
-    "date": "2027-01-01"
+    "date": "2027-01-01",
+    "hold": true,
+    "hold_reason": "duplicate topic (owner 2026-12-24: remove duplicates)"
   },
   {
     "kind": "reel",
@@ -1768,7 +1771,9 @@
     "order": 93,
     "caption_ig": "A four-step website reset for the new year. Save it for your first work day of 2027.\n\n#WebDesign #SmallBusiness #UXDesign #WebsiteTips #ARDesign",
     "caption_fb": "A four-step website reset for the new year. Save it for your first work day of 2027.",
-    "date": "2026-12-30"
+    "date": "2026-12-30",
+    "hold": true,
+    "hold_reason": "duplicate topic (owner 2026-12-24: remove duplicates)"
   },
   {
     "kind": "reel",
@@ -1796,7 +1801,7 @@
     "order": 94,
     "caption_ig": "Happy New Year from AR Design. Thank you for being here early. See you in 2027.\n\n#HappyNewYear #NewYear2027 #DigitalArt #CreativeStudio #ARDesign",
     "caption_fb": "Happy New Year from AR Design. Thank you for being here early. See you in 2027.",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "kind": "reel",
@@ -1810,6 +1815,58 @@
     "order": 95,
     "caption_ig": "A florist site full of poetry and no way to order. One fix later: delivery time, prices and one button.\n\nSend this to your local florist.\n\nConcept demo, fictional business.\n\n#WebDesign #SmallBusiness #UXDesign #WebsiteTips #ARDesign",
     "caption_fb": "A florist site full of poetry and no way to order. One fix later: delivery time, prices and one button.\n\nSend this to your local florist.\n\nConcept demo, fictional business."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/R54/R54_before-the-shape-noise.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/R54/R54_before-the-shape-noise.mp4"
+    ],
+    "id": "R54",
+    "order": 98,
+    "caption_ig": "Every project starts as noise. The work is finding the shape.\n\nLiving Galaxy, an original study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
+    "caption_fb": "Every project starts as noise. The work is finding the shape.\n\nLiving Galaxy, an original study by AR Design."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/R63/R63_many-points-one-picture.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/R63/R63_many-points-one-picture.mp4"
+    ],
+    "id": "R63",
+    "order": 107,
+    "caption_ig": "Many points, one picture. Good content works the same way.\n\nAn original particle study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
+    "caption_fb": "Many points, one picture. Good content works the same way.\n\nAn original particle study by AR Design."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/R59/R59_light-decides-where-you-look.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/R59/R59_light-decides-where-you-look.mp4"
+    ],
+    "id": "R59",
+    "order": 103,
+    "caption_ig": "Light decides where you look. On a website, contrast does the same job.\n\nGRAVITY, an original 3D study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
+    "caption_fb": "Light decides where you look. On a website, contrast does the same job.\n\nGRAVITY, an original 3D study by AR Design."
+  },
+  {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/R67/R67_motion-with-a-direction.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/R67/R67_motion-with-a-direction.mp4"
+    ],
+    "id": "R67",
+    "order": 111,
+    "caption_ig": "Motion with a direction. On a website, animation should guide the eye, not perform.\n\nLiving Galaxy, by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
+    "caption_fb": "Motion with a direction. On a website, animation should guide the eye, not perform.\n\nLiving Galaxy, by AR Design."
   },
   {
     "kind": "reel",
@@ -1836,19 +1893,6 @@
     "order": 97,
     "caption_ig": "Nobody with water on the floor reads a slogan. Show the problem you solve, the phone button and a price promise.\n\nConcept demo, fictional business.\n\n#WebDesign #SmallBusiness #UXDesign #WebsiteTips #ARDesign",
     "caption_fb": "Nobody with water on the floor reads a slogan. Show the problem you solve, the phone button and a price promise.\n\nConcept demo, fictional business."
-  },
-  {
-    "kind": "reel",
-    "files_ig": [
-      "content-hub/ar02/R54/R54_before-the-shape-noise.mp4"
-    ],
-    "files_fb": [
-      "content-hub/ar02/R54/R54_before-the-shape-noise.mp4"
-    ],
-    "id": "R54",
-    "order": 98,
-    "caption_ig": "Every project starts as noise. The work is finding the shape.\n\nLiving Galaxy, an original study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
-    "caption_fb": "Every project starts as noise. The work is finding the shape.\n\nLiving Galaxy, an original study by AR Design."
   },
   {
     "kind": "reel",
@@ -1905,19 +1949,6 @@
   {
     "kind": "reel",
     "files_ig": [
-      "content-hub/ar02/R59/R59_light-decides-where-you-look.mp4"
-    ],
-    "files_fb": [
-      "content-hub/ar02/R59/R59_light-decides-where-you-look.mp4"
-    ],
-    "id": "R59",
-    "order": 103,
-    "caption_ig": "Light decides where you look. On a website, contrast does the same job.\n\nGRAVITY, an original 3D study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
-    "caption_fb": "Light decides where you look. On a website, contrast does the same job.\n\nGRAVITY, an original 3D study by AR Design."
-  },
-  {
-    "kind": "reel",
-    "files_ig": [
       "content-hub/ar02/R60/R60_a-great-website-does-3-things.mp4"
     ],
     "files_fb": [
@@ -1957,19 +1988,6 @@
   {
     "kind": "reel",
     "files_ig": [
-      "content-hub/ar02/R63/R63_many-points-one-picture.mp4"
-    ],
-    "files_fb": [
-      "content-hub/ar02/R63/R63_many-points-one-picture.mp4"
-    ],
-    "id": "R63",
-    "order": 107,
-    "caption_ig": "Many points, one picture. Good content works the same way.\n\nAn original particle study by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
-    "caption_fb": "Many points, one picture. Good content works the same way.\n\nAn original particle study by AR Design."
-  },
-  {
-    "kind": "reel",
-    "files_ig": [
       "content-hub/ar02/R64/R64_people-read-your-whole-homepage.mp4"
     ],
     "files_fb": [
@@ -2005,19 +2023,6 @@
     "order": 110,
     "caption_ig": "Couples compare several planners in one evening. The one that shows packages and prices makes it easy to reach out.\n\nConcept demo, fictional business.\n\n#WebDesign #SmallBusiness #UXDesign #WebsiteTips #ARDesign",
     "caption_fb": "Couples compare several planners in one evening. The one that shows packages and prices makes it easy to reach out.\n\nConcept demo, fictional business."
-  },
-  {
-    "kind": "reel",
-    "files_ig": [
-      "content-hub/ar02/R67/R67_motion-with-a-direction.mp4"
-    ],
-    "files_fb": [
-      "content-hub/ar02/R67/R67_motion-with-a-direction.mp4"
-    ],
-    "id": "R67",
-    "order": 111,
-    "caption_ig": "Motion with a direction. On a website, animation should guide the eye, not perform.\n\nLiving Galaxy, by AR Design.\n\n#MotionDesign #3DArt #CreativeDirection #DigitalArt #ARDesign",
-    "caption_fb": "Motion with a direction. On a website, animation should guide the eye, not perform.\n\nLiving Galaxy, by AR Design."
   },
   {
     "kind": "reel",
