@@ -801,6 +801,20 @@
     "caption_fb": "Look at your website with fresh eyes. A first-time visitor knows nothing about you: they look for one clear path and follow whatever stands out.\n\nStart a conversation with AR Design. Link in our profile."
   },
   {
+    "kind": "reel",
+    "files_ig": [
+      "content-hub/ar02/TLA01/TLA01_the-little-architect.mp4"
+    ],
+    "files_fb": [
+      "content-hub/ar02/TLA01/TLA01_the-little-architect.mp4"
+    ],
+    "id": "TLA01",
+    "order": 130,
+    "date": "2026-12-24",
+    "caption_ig": "The Little Architect.\n\nIt's never too late to begin again.\nSometimes, that's where the magic begins.\n\nMerry Christmas from AR Design.\nwithardesign.com\n\nAI-generated Christmas film.\n\n#MerryChristmas #AnimatedFilm #AIFilm #Motion #DesignStudio",
+    "caption_fb": "The Little Architect. A Christmas story from AR Design.\n\nIt's never too late to begin again. Sometimes, that's where the magic begins.\n\nMerry Christmas! withardesign.com\n\nAI-generated Christmas film."
+  },
+  {
     "kind": "carousel",
     "files_ig": [
       "content-hub/ar02/C19/C19_01.png",
