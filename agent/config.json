@@ -562,8 +562,8 @@
       "networking": "soft and expert: comment and connect first, no pitch in the first message, one useful observation, never mass-mail"
     },
     "engagement": {
-      "enabled": false,
-      "_paused_reason": "2026-12-08 owner: paused (Claude cost, Meta 400 on part of targets). Rollback: true",
+      "enabled": true,
+      "_paused_reason": "2026-12-08 paused; 2026-12-24 owner: resumed (Haiku, ~1 call/day)",
       "mode": "drafts to telegram, owner posts by hand (instagram's api cannot comment on other accounts; bots cause shadow bans)",
       "targets": [
         "figma",

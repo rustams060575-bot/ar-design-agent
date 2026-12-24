@@ -69,7 +69,7 @@ def next_item(queue: list, state: dict, slot: str, kind: str | None = None, day=
     for i, q in open_:
         if want is None or q["kind"] == want:
             return i, q
-    if want and slot in SLOT_KIND and open_:  # that kind ran out: publish the other kind rather than skip the slot
+    if want and slot == "evening" and open_ and False:  # disabled 2026-12-24 (owner: carousels max 2/week, no template filler); reels ran out: publish a carousel rather than skip (the morning slot never substitutes a reel: 1 reel a day)
         return open_[0]
     return None, None
 
