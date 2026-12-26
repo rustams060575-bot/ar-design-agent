@@ -1440,6 +1440,20 @@
         "instagram": "published:18108977945377254",
         "facebook": "published:1735753847979416"
       }
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:01",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "R44",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18143048998654676",
+        "facebook": "published:2259830428749778"
+      }
     }
   ],
   "reel_i": 4,
