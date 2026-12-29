@@ -1496,6 +1496,20 @@
         "instagram": "published:18483324298188162",
         "facebook": "published:1732500578383199"
       }
+    },
+    {
+      "date": "2026-12-28",
+      "time": "21:01",
+      "slot": "evening",
+      "kind": "reel",
+      "id": "TLA02",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18127424677977739",
+        "facebook": "published:1186017530463846"
+      }
     }
   ],
   "reel_i": 4,
