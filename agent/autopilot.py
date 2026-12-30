@@ -246,6 +246,12 @@ def run_autopilot(cfg: dict) -> int:
         leads_report.run_if_due(cfg, ar02.slot_of(et))
     except Exception as exc:  # noqa: BLE001 - the lead report must never break the publishing run
         print(f"[leads] failed: {type(exc).__name__}: {str(exc)[:160]}")
+    if ar02.slot_of(et) == "morning":  # AR TARGET daily pack on the exact 09:00 ET trigger; engage.py sends it once a day
+        try:
+            import engage
+            engage.run_engage(cfg)
+        except Exception as exc:  # noqa: BLE001 - drafts must never break the publishing run
+            print(f"[engage] failed: {type(exc).__name__}: {str(exc)[:160]}")
     return rc
 
 
