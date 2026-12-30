@@ -519,8 +519,39 @@ async function onMessage(msg, updateId) {
   return tg("sendMessage", { chat_id: chat, text: "Неизвестная команда. Напишите /help" });
 }
 
+// AR TARGET pack (agent/engage.py): "en:<done|skip>:<post id>". Nothing is posted anywhere: the owner's mark goes to the history
+// in the private memory repository and the pressed button is ticked. A mis-tap is corrected by the other button.
+const ENGAGE_MARK = /^en:(done|skip):([0-9]{5,30}|test)$/;
+async function handleEngageMark(cb) {
+  const m = ENGAGE_MARK.exec(cb.data || "");
+  if (!m || !cb.message) return tg("answerCallbackQuery", { callback_query_id: cb.id, text: "Неизвестное действие" });
+  const [, status, id] = m;
+  const rows = ((cb.message.reply_markup || {}).inline_keyboard || []).slice(0, -1); // copy and link buttons stay
+  const urls = rows.flat().map((b) => b.url).filter(Boolean);
+  const note = status === "done" ? "Готово, записал" : "Пропущено, записал";
+  if (id !== "test") {
+    const store = createStore({ ...env.storeEnv(), MEMORY_PATH: "engage_history.json" }, undefined, {
+      empty: () => ({ posts: {} }), normalize: (d) => ({ posts: (d && d.posts) || {} }),
+    });
+    try {
+      if (!store.enabled) throw new Error(store.reason);
+      await store.update((doc) => { doc.posts[id] = { status, at: new Date().toISOString(), post: urls[0] || "", profile: urls[1] || "" }; }, "engage: mark [skip ci]");
+    } catch (err) {
+      console.error("engage mark:", err && err.message);
+      return tg("answerCallbackQuery", { callback_query_id: cb.id, text: "Не удалось сохранить отметку, нажмите ещё раз", show_alert: true });
+    }
+  }
+  await tg("answerCallbackQuery", { callback_query_id: cb.id, text: note });
+  const button = (key, text) => ({ text: (key === status ? "✅ " : "") + text, callback_data: `en:${key}:${id}` });
+  return tg("editMessageReplyMarkup", {
+    chat_id: cb.message.chat.id, message_id: cb.message.message_id,
+    reply_markup: { inline_keyboard: [...rows, [button("done", "Готово"), button("skip", "Пропустить")]] },
+  });
+}
+
 async function onCallback(cb) {
   const chat = cb.message && cb.message.chat.id;
+  if ((cb.data || "").startsWith("en:")) return handleEngageMark(cb);
   if ((cb.data || "").startsWith("ard:")) return arDirector.handleCallback(cb, { tg });
   if ((cb.data || "").startsWith("ls:")) return handleLeadAction(cb, { tg, env });
   if ((cb.data || "").startsWith("ch:")) return channel.handleCallback(cb, {});

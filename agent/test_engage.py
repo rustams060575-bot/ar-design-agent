@@ -34,12 +34,12 @@ def posts(g, handle, limit=5):
 class Pack(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
-        self.sent, self.calls, self.ok = [], [], True
+        self.sent, self.marks, self.calls, self.ok = [], [], [], True
         engage.llm.last_usage = {"input_tokens": 6000, "output_tokens": 3000}
         reply = lambda *a, **k: (self.calls.append(1), json.dumps([{**ROW, "i": i} for i in range(15)], ensure_ascii=False))[1]
         self.p = [mock.patch.object(engage, "STATE_PATH", Path(self.dir.name) / "hub" / "s.json"), mock.patch.object(engage, "Graph", G),
                   mock.patch.object(engage, "fetch_posts", posts), mock.patch.object(engage, "feed", lambda *a: [{"title": "t", "link": "https://x.y/1"}]),
-                  mock.patch.object(engage, "send_text", lambda t: (self.sent.append(t), self.ok)[1]), mock.patch.object(engage.llm, "once", reply),
+                  mock.patch.object(engage, "send_text", lambda t, m=None: (self.sent.append(t), self.marks.append(m), self.ok)[2]), mock.patch.object(engage.llm, "once", reply),
                   mock.patch.dict(os.environ, {"SEARCH_QUERY": ""})]
         [p.start() for p in self.p]
 
@@ -63,6 +63,22 @@ class Pack(unittest.TestCase):
             self.assertIn(name, text)
         self.assertIn("6000 + 3000, $0.0021", text)
         self.assertEqual(len(st["usage"]), 1)
+
+    def test_card_buttons(self):
+        engage.run_engage(CFG)
+        cards = [m["inline_keyboard"] for m in self.marks if m]
+        self.assertGreaterEqual(len(cards), 5)
+        for rows in cards:
+            self.assertEqual(rows[0][0]["copy_text"], {"text": ROW["comment"]})   # English only: no translation, no service text
+            self.assertLessEqual(len(rows[0][0]["copy_text"]["text"]), 256)      # Telegram limit
+            self.assertIn("/p/", rows[1][0]["url"])
+            self.assertTrue(rows[1][1]["url"].startswith("https://www.instagram.com/"))
+            self.assertTrue(all(len(b["callback_data"].encode()) <= 64 for b in rows[2]))
+
+    def test_sample_card_touches_nothing(self):
+        os.environ["SEARCH_QUERY"] = "test"
+        self.assertEqual(engage.run_engage(CFG), 0)
+        self.assertEqual((len(self.sent), self.calls, engage.STATE_PATH.exists()), (1, [], False))
 
     def test_not_delivered_is_not_recorded(self):
         self.ok = False

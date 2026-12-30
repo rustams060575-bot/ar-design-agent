@@ -15,6 +15,10 @@ Rules (config.json -> james.engagement) are enforced in code, not in the prompt:
 
     python agent/scraper.py --action engage                  the daily pack
     python agent/scraper.py --action engage --query check    candidates in the log: no model, no Telegram, no state
+    python agent/scraper.py --action engage --query test     one sample card to the owner: no model, no state
+
+Card buttons: copy the English comment (Telegram copies it on the phone), open the post, open the profile, done / skip
+(api/telegram.js keeps that history in the private memory repository, engage_history.json).
 """
 from __future__ import annotations
 
@@ -244,6 +248,21 @@ def linkedin_today(et: datetime) -> str:
     return part.group(1).strip() if part else ""
 
 
+def card(n: int, total: int, p: dict, d: dict) -> dict:
+    """One comment = one message; the copy button holds the English text and nothing else."""
+    return {"text": f"{n}/{total} · @{p['handle']} · {GROUPS.get(p['group'], p['group'])}\n\nEN: {d['comment']}\n\nRU: {d['ru']}\n\nОснование в посте: «{d['source'][:140]}»",
+            "markup": {"inline_keyboard": [
+                [{"text": "📋 Скопировать комментарий", "copy_text": {"text": d["comment"]}}],
+                [{"text": "Открыть публикацию", "url": p["permalink"]}, {"text": "Профиль: подписаться", "url": f"https://www.instagram.com/{p['handle']}/"}],
+                [{"text": "Готово", "callback_data": f"en:done:{p['id']}"}, {"text": "Пропустить", "callback_data": f"en:skip:{p['id']}"}]]}}
+
+
+SAMPLE = ({"handle": "snohetta", "group": "premium", "id": "test", "permalink": "https://www.instagram.com/reel/DhlMI-noT-l/"},
+          {"comment": "An opera house that's open to everyone, not only to those attending a performance, is a generous brief.",
+           "ru": "Оперный театр, открытый для всех, а не только для зрителей спектакля, – это щедрый замысел.",
+           "source": "an opera house should be open and accessible to everyone, not only those attending a performance"})
+
+
 def split(blocks: list[str]) -> list[str]:
     text, parts = "", []
     for b in blocks:
@@ -258,12 +277,13 @@ def deliver(state: dict, today: str) -> int:
     """Sends what is left of the pending pack; a failed part stays for the next run, which does not call the model."""
     pack = state["pending"]
     while pack["parts"]:
-        if not send_text(pack["parts"][0]):
+        part = pack["parts"][0]
+        if not (send_text(part["text"], part["markup"]) if isinstance(part, dict) else send_text(part)):
             save_state(state)
             print("[engage] telegram delivery failed: the pack is kept for the next run")
             return 1
         pack["parts"].pop(0)
-    state["sent"] = (state["sent"] + pack["sent"])[-400:]
+    state["sent"] = (state["sent"] + pack["sent"])[-3000:]
     state["follow"] += pack["follow"]
     state["links"] = (state["links"] + pack["links"])[-200:]
     state["last_pack"] = today
@@ -281,6 +301,9 @@ def run_engage(cfg: dict) -> int:
     now = datetime.now(timezone.utc)
     et = now.astimezone(ZoneInfo(cfg["james"]["autopilot"].get("timezone", "America/New_York")))
     today, check = et.date().isoformat(), os.getenv("SEARCH_QUERY", "").strip().lower() == "check"
+    if os.getenv("SEARCH_QUERY", "").strip().lower() == "test":
+        c = card(1, 1, *SAMPLE)
+        return 0 if send_text("ТЕСТ кнопок, не для публикации\n\n" + c["text"], c["markup"]) else 1
     state = load_state()
     state.setdefault("follow", [])
     state.setdefault("links", [])
@@ -332,9 +355,8 @@ def run_engage(cfg: dict) -> int:
         head += "\nМодель не ответила. Повторного платного вызова сегодня не будет, комментарии придут завтра."
     if picks:
         head += "\n" + spend(cfg, state, today)
-    blocks = [head]
-    for n, (p, d) in enumerate(chosen, 1):
-        blocks.append(f"{n}. @{p['handle']} · {GROUPS.get(p['group'], p['group'])}\n{p['permalink']}\nEN: {d['comment']}\nRU: {d['ru']}\nОснование в посте: «{d['source'][:140]}»")
+    cards = [card(n, len(chosen), p, d) for n, (p, d) in enumerate(chosen, 1)]
+    blocks: list[str] = []
     follow = balance([p for p in picks if p["handle"] not in state["follow"]], ecfg.get("follow_per_day", 2))
     if follow:
         blocks.append("Подписаться (если ещё не подписаны):\n" + "\n".join(
@@ -349,6 +371,6 @@ def run_engage(cfg: dict) -> int:
     post = linkedin_today(et)
     if post:
         blocks.append("LinkedIn: черновик поста на сегодня, публикуете вручную\n" + post)
-    state["pending"] = {"day": today, "parts": split(blocks), "follow": [p["handle"] for p in follow], "links": links,
+    state["pending"] = {"day": today, "parts": [head, *cards, *(split(blocks) if blocks else [])], "follow": [p["handle"] for p in follow], "links": links,
                         "sent": [{"post": p["id"], "account": p["handle"], "at": now.isoformat()} for p, _ in chosen]}
     return deliver(state, today)
