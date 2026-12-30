@@ -330,6 +330,11 @@ def run_engage(cfg: dict) -> int:
     print(f"[engage] candidates {len(picks)}, accounts read {why['read']}, no fresh post {why['no_fresh']}, "
           f"week limit {why['week_limit']}, unavailable {why['unavailable']}")
     if check:
+        try:  # names of the granted permissions only: which of the owner's next steps still need Meta
+            perms = g._call("GET", "me/permissions", g.ig_token).get("data", [])
+            print("[check] granted: " + ", ".join(sorted(x["permission"] for x in perms if x.get("status") == "granted")))
+        except (AttributeError, RuntimeError) as exc:
+            print(f"[check] permissions unreadable: {str(exc)[:90]}")
         for p in picks:
             print("[check] " + json.dumps({k: p.get(k) for k in ("handle", "group", "name", "followers", "permalink", "timestamp", "media_type", "caption")}, ensure_ascii=False)[:1500])
         return 0
