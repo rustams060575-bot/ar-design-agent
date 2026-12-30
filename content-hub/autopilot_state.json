@@ -1524,6 +1524,20 @@
         "instagram": "published:17918162949575753",
         "facebook": "published:1188180787454394"
       }
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "post",
+      "id": "C44",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18102647426450574",
+        "facebook": "published:1542301175627947_122124221421535097"
+      }
     }
   ],
   "reel_i": 4,
