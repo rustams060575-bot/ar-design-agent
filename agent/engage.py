@@ -2,7 +2,7 @@
 
 Instagram does NOT let apps comment on other people's posts through the official API, and bots that fake it are exactly what
 triggers shadow bans. So james reads public posts of a curated target list (Graph API business_discovery, read-only), drafts
-one comment per post (EN + full RU translation), adds accounts worth following and fresh Readymag / Behance / LinkedIn items,
+one comment per post (EN + full RU translation), adds accounts worth following, a fresh Readymag article and the LinkedIn draft of the day,
 and sends ONE pack a day to the owner's Telegram. The owner approves, pastes and follows by hand.
 
 Rules (config.json -> james.engagement) are enforced in code, not in the prompt:
@@ -122,7 +122,7 @@ def collect(cfg: dict, g: Graph, state: dict, now: datetime, need: int) -> tuple
         if s["at"] >= week_ago:
             per_week[s["account"]] = per_week.get(s["account"], 0) + 1
     groups = target_groups(ecfg)
-    picks, why = [], {"read": 0, "week_limit": 0, "unavailable": [], "no_fresh": 0}
+    picks, why = [], {"read": 0, "week_limit": 0, "unavailable": [], "no_fresh": []}
     for handle in rotation(groups, state):
         if len(picks) >= need:
             break
@@ -142,7 +142,7 @@ def collect(cfg: dict, g: Graph, state: dict, now: datetime, need: int) -> tuple
                 picks.append({**p, "handle": handle, "group": groups[handle]})  # one post per account per pack
                 break
         else:
-            why["no_fresh"] += 1
+            why["no_fresh"].append(handle)
     return picks, why
 
 
@@ -234,7 +234,7 @@ def run_engage(cfg: dict) -> int:
         print("[engage] no instagram credentials")
         return 1
     goal, cap = ecfg.get("min_per_day", 5), ecfg.get("max_per_day", 6)
-    picks, why = collect(cfg, g, state, now, 60 if check else ecfg.get("candidates", 14))
+    picks, why = collect(cfg, g, state, now, 200 if check else ecfg.get("candidates", 14))
     print(f"[engage] candidates {len(picks)}, accounts read {why['read']}, no fresh post {why['no_fresh']}, "
           f"week limit {why['week_limit']}, unavailable {why['unavailable']}")
     if check:
@@ -253,7 +253,7 @@ def run_engage(cfg: dict) -> int:
 
     head = f"AR TARGET · {et:%d.%m.%Y}\nInstagram: {len(chosen)} комментариев. Ничего не опубликовано: вы проверяете и ставите вручную, с паузой от {ecfg.get('min_gap_minutes', 8)} минут."
     if len(chosen) < goal:
-        head += (f"\nМеньше {goal}: свежих публикаций {len(picks)}, прошли проверку {len(drafts)}, без свежих постов {why['no_fresh']} аккаунтов, "
+        head += (f"\nМеньше {goal}: свежих публикаций {len(picks)}, прошли проверку {len(drafts)}, без свежих постов {len(why['no_fresh'])} аккаунтов, "
                  f"недоступны {len(why['unavailable'])}.")
     blocks = [head]
     for n, (p, d) in enumerate(chosen, 1):
