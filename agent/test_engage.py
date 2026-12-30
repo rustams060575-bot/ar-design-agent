@@ -91,6 +91,16 @@ class Pack(unittest.TestCase):
         finally:
             self.p[5].start()
 
+    def test_request_limit_stops_reading(self):
+        seen = []
+
+        def limited(g, handle, limit=5):
+            seen.append(handle)
+            raise RuntimeError("meta 403: (#4) Application request limit reached (code 4)")
+        with mock.patch.object(engage, "fetch_posts", limited):
+            engage.run_engage(CFG)
+        self.assertEqual((len(seen), self.calls), (1, []))
+
     def test_balance(self):
         row = lambda n, g, f, q="": ({"handle": n, "group": g, "followers": f}, {"comment": n + q})
         got = engage.balance([row("big", "motion", 9_000_000), row("small", "motion", 900), row("a", "clients", 5, "?"), row("b", "digital", 5, "?"), row("c", "digital", 5)],

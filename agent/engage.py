@@ -136,8 +136,8 @@ def collect(cfg: dict, g: Graph, state: dict, now: datetime, need: int) -> tuple
     taken: dict[str, int] = {}
     picks, why = [], {"read": 0, "week_limit": 0, "unavailable": [], "no_fresh": []}
     for handle in rotation(groups, state):
-        if len(picks) >= need:
-            break
+        if len(picks) >= need or why["read"] + len(why["unavailable"]) >= ecfg.get("max_reads", 80):
+            break  # Meta allows about 200 requests an hour for the whole app, the publishing included
         if taken.get(groups[handle], 0) >= quota:
             continue
         if per_week.get(handle, 0) >= ecfg.get("per_account_week", 2):
@@ -146,6 +146,9 @@ def collect(cfg: dict, g: Graph, state: dict, now: datetime, need: int) -> tuple
         try:
             posts = fetch_posts(g, handle)
         except RuntimeError as exc:
+            if "code 4)" in str(exc):
+                print("[engage] meta request limit reached: reading stopped")
+                break
             why["unavailable"].append(handle)
             print(f"[engage] {handle}: skipped ({str(exc)[:90]})")
             continue
