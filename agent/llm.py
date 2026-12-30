@@ -6,6 +6,7 @@ import time
 
 import requests
 
+last_usage: dict = {}  # token usage of the last Anthropic answer
 last_stop_reason: str | None = None  # stop_reason of the last Anthropic answer ("end_turn", "max_tokens", ...), for diagnostics
 
 
@@ -26,8 +27,9 @@ def _anthropic(system: str, prompt: str, cfg: dict, max_tokens: int, timeout: in
         timeout=timeout,
     )
     r.raise_for_status()
-    global last_stop_reason
+    global last_stop_reason, last_usage
     data = r.json()
+    last_usage = data.get("usage") or {}
     last_stop_reason = data.get("stop_reason")
     return "".join(b.get("text", "") for b in data["content"] if b.get("type") == "text")
 
@@ -58,6 +60,21 @@ _calls = 0
 # hard stop for runaway loops; the workflow sets LLM_MAX_CALLS_PER_RUN (repo variable) - 260 was the old lead-search maximum
 MAX_CALLS_PER_RUN = int(os.getenv("LLM_MAX_CALLS_PER_RUN") or 260)
 LLM_ENABLED = (os.getenv("LLM_ENABLED") or "true").strip().lower() not in ("0", "false", "off", "no")  # global LLM kill switch
+
+
+def once(system: str, prompt: str, cfg: dict, max_tokens: int, model: str) -> str | None:
+    """Exactly one Anthropic request: no retry, no second provider. For jobs with a daily call limit."""
+    global last_usage
+    last_usage = {}
+    if not LLM_ENABLED or not os.getenv("ANTHROPIC_API_KEY"):
+        print("[llm] once: disabled or no key")
+        return None
+    try:
+        return _anthropic(system, prompt, cfg, max_tokens, 240, model=model)
+    except (requests.RequestException, KeyError, ValueError) as exc:
+        code = getattr(getattr(exc, "response", None), "status_code", "")
+        print(f"[llm] once failed: {type(exc).__name__} {code}")  # never print URLs/keys
+        return None
 
 
 def complete(system: str, prompt: str, cfg: dict, max_tokens: int | None = None, model: str | None = None) -> str | None:

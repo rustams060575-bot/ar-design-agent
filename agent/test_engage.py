@@ -35,10 +35,11 @@ class Pack(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.sent, self.calls, self.ok = [], [], True
-        reply = lambda *a, **k: (self.calls.append(1), json.dumps([{**ROW, "i": i} for i in range(14)], ensure_ascii=False))[1]
+        engage.llm.last_usage = {"input_tokens": 6000, "output_tokens": 3000}
+        reply = lambda *a, **k: (self.calls.append(1), json.dumps([{**ROW, "i": i} for i in range(15)], ensure_ascii=False))[1]
         self.p = [mock.patch.object(engage, "STATE_PATH", Path(self.dir.name) / "hub" / "s.json"), mock.patch.object(engage, "Graph", G),
                   mock.patch.object(engage, "fetch_posts", posts), mock.patch.object(engage, "feed", lambda *a: [{"title": "t", "link": "https://x.y/1"}]),
-                  mock.patch.object(engage, "send_text", lambda t: (self.sent.append(t), self.ok)[1]), mock.patch.object(engage.llm, "complete", reply),
+                  mock.patch.object(engage, "send_text", lambda t: (self.sent.append(t), self.ok)[1]), mock.patch.object(engage.llm, "once", reply),
                   mock.patch.dict(os.environ, {"SEARCH_QUERY": ""})]
         [p.start() for p in self.p]
 
@@ -58,11 +59,43 @@ class Pack(unittest.TestCase):
         self.assertEqual((len(self.sent), len(self.calls)), (n, 1))          # second trigger: no duplicate, no second model call
         st = engage.load_state()
         self.assertEqual(len({s["account"] for s in st["sent"]}), len(st["sent"]))
+        for name in engage.GROUPS.values():                                  # every direction is in the pack
+            self.assertIn(name, text)
+        self.assertIn("6000 + 3000, $0.0021", text)
+        self.assertEqual(len(st["usage"]), 1)
 
     def test_not_delivered_is_not_recorded(self):
         self.ok = False
         self.assertEqual(engage.run_engage(CFG), 1)
         self.assertEqual(engage.load_state()["sent"], [])
+        self.ok = True                                                       # the reserve run resends the same pack, the model is not asked again
+        self.assertEqual(engage.run_engage(CFG), 0)
+        self.assertEqual(len(self.calls), 1)
+        self.assertGreaterEqual(len(engage.load_state()["sent"]), 5)
+        self.assertNotIn("pending", engage.load_state())
+
+    def test_crash_does_not_buy_a_second_request(self):
+        with mock.patch.object(engage.llm, "once", side_effect=KeyboardInterrupt):
+            self.assertRaises(KeyboardInterrupt, engage.run_engage, CFG)
+        engage.run_engage(CFG)
+        self.assertEqual(self.calls, [])
+
+    def test_once_is_one_http_request(self):
+        import llm
+        self.p[5].stop()
+        try:
+            with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "x", "OPENAI_API_KEY": "y"}), mock.patch.object(llm, "LLM_ENABLED", True), \
+                    mock.patch.object(llm.requests, "post", side_effect=llm.requests.ConnectionError) as post:
+                self.assertIsNone(llm.once("s", "p", CFG, 10, "claude-haiku-5-5"))
+            self.assertEqual(post.call_count, 1)
+        finally:
+            self.p[5].start()
+
+    def test_balance(self):
+        row = lambda n, g, f, q="": ({"handle": n, "group": g, "followers": f}, {"comment": n + q})
+        got = engage.balance([row("big", "motion", 9_000_000), row("small", "motion", 900), row("a", "clients", 5, "?"), row("b", "digital", 5, "?"), row("c", "digital", 5)],
+                             5, lambda x: x[0], lambda x: "?" in x[1]["comment"])
+        self.assertEqual([x[0]["handle"] for x in got], ["small", "a", "c", "big"])
 
     def test_check_touches_nothing(self):
         os.environ["SEARCH_QUERY"] = "check"
@@ -70,22 +103,23 @@ class Pack(unittest.TestCase):
         self.assertEqual((self.sent, self.calls, engage.STATE_PATH.exists()), ([], [], False))
 
     def test_model_silent_warns_once(self):
-        with mock.patch.object(engage.llm, "complete", lambda *a, **k: None):
+        with mock.patch.object(engage.llm, "once", lambda *a, **k: None):
             engage.run_engage(CFG)
             engage.run_engage(CFG)
-        self.assertEqual(len(self.sent), 1)
+        self.assertEqual(sum("Модель не ответила" in t for t in self.sent), 1)
 
     def test_validator(self):
         self.assertTrue(engage.valid_comment(ROW, CAP))
         for bad in ({"comment": None}, {"ru": ""}, {"source": "a facade made of recycled brick"}, {"comment": ROW["comment"] + " Great work"},
                     {"comment": "You should open the staircase to the reading room even more, it would help."}, {"comment": ROW["comment"] + " https://a.b"},
+                    {"comment": "The warm colors around the public staircase make the climb feel calm."},
                     {"comment": "Our studio builds websites around the same staircase idea for libraries."}):
             self.assertFalse(engage.valid_comment({**ROW, **bad}, CAP), bad)
 
     def test_rotation_mixes_groups_and_capacity(self):
         groups = engage.target_groups(CFG["james"]["engagement"])
-        self.assertEqual(len({groups[h] for h in engage.rotation(groups, {})[:4]}), 4)
-        self.assertGreaterEqual(len(groups) * 2, 7 * 5)                      # weekly limit leaves room for 5 a day
+        self.assertEqual(len({groups[h] for h in engage.rotation(groups, {})[:5]}), 5)
+        self.assertGreaterEqual(len(groups), 7 * 5)                      # weekly limit leaves room for 5 a day
 
 
 if __name__ == "__main__":

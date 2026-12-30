@@ -99,6 +99,18 @@ jobs:
           LLM_ENABLED: ${{ vars.LLM_ENABLED || 'true' }}                  # repo variable LLM_ENABLED=false: no Claude/OpenAI calls at all
           LLM_MAX_CALLS_PER_RUN: ${{ vars.LLM_MAX_CALLS_PER_RUN || '20' }}  # weekly LinkedIn needs 1-2 calls
 
+      - name: Keep the AR TARGET state when the run failed (the one paid request of the day must not repeat)
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content-hub/engage_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update outreach state [skip ci]" -- content-hub/engage_state.json
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
       - name: Persist state (prevents duplicate outreach, keeps drafts for the Send button)
         run: |
           git config user.name "github-actions[bot]"
