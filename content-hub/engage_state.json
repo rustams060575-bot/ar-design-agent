@@ -170,7 +170,51 @@
    "post": "18124041218045024",
    "account": "notionhq",
    "at": "2026-12-30T20:51:51.820052+00:00"
+  },
+  {
+   "post": "18128830654915783",
+   "account": "obys_agency",
+   "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18114740705219272",
+   "account": "henninglarsenarchitects",
+   "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18021463145750775",
+   "account": "anthropicai",
+   "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18058959731821849",
+   "account": "sohohouse",
+   "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18027687137714377",
+   "account": "itsnicethat",
+   "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18070402469551605",
+   "account": "abduzeedo",
+   "at": "2026-12-31T14:01:27.710805+00:00"
   }
  ],
- "last_pack": "2026-12-30"
+ "last_pack": "2026-12-31",
+ "follow": [
+  "obys_agency",
+  "henninglarsenarchitects"
+ ],
+ "links": [
+  "https://blog.readymag.com/designers-responsibility/"
+ ],
+ "usage": [
+  {
+   "day": "2026-12-31",
+   "in": 2836,
+   "out": 5338
+  }
+ ]
 }
