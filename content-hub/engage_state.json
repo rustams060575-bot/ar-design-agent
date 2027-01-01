@@ -200,21 +200,59 @@
    "post": "18070402469551605",
    "account": "abduzeedo",
    "at": "2026-12-31T14:01:27.710805+00:00"
+  },
+  {
+   "post": "18222030643360423",
+   "account": "yabupushelberg",
+   "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "17920108908574349",
+   "account": "1hotels",
+   "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "18102334682659908",
+   "account": "thebrandidentity",
+   "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "18126380584954183",
+   "account": "canva",
+   "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "18114962168262514",
+   "account": "normarchitects",
+   "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "18371715694302052",
+   "account": "acehotel",
+   "at": "2027-01-01T14:01:11.045358+00:00"
   }
  ],
- "last_pack": "2026-12-31",
+ "last_pack": "2027-01-01",
  "follow": [
   "obys_agency",
-  "henninglarsenarchitects"
+  "henninglarsenarchitects",
+  "yabupushelberg",
+  "instrument"
  ],
  "links": [
-  "https://blog.readymag.com/designers-responsibility/"
+  "https://blog.readymag.com/designers-responsibility/",
+  "https://blog.readymag.com/what-keeps-a-brand-identity-alive/"
  ],
  "usage": [
   {
    "day": "2026-12-31",
    "in": 2836,
    "out": 5338
+  },
+  {
+   "day": "2027-01-01",
+   "in": 2557,
+   "out": 4762
   }
  ]
 }
