@@ -1580,6 +1580,20 @@
         "instagram": "published:18104718650542647",
         "facebook": "published:1536850578293408"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "time": "09:01",
+      "slot": "morning",
+      "kind": "post",
+      "id": "C24",
+      "source": "ar02",
+      "live": true,
+      "ok": true,
+      "result": {
+        "instagram": "published:18118553822234333",
+        "facebook": "published:1542301175627947_122125038693535097"
+      }
     }
   ],
   "reel_i": 4,

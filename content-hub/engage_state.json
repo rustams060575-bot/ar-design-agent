@@ -230,18 +230,51 @@
    "post": "18371715694302052",
    "account": "acehotel",
    "at": "2027-01-01T14:01:11.045358+00:00"
+  },
+  {
+   "post": "18165005986444418",
+   "account": "instrument",
+   "at": "2027-01-02T14:02:07.504702+00:00"
+  },
+  {
+   "post": "18083713289746598",
+   "account": "studiomk27",
+   "at": "2027-01-02T14:02:07.504702+00:00"
+  },
+  {
+   "post": "18098025248702447",
+   "account": "schoolofmotion",
+   "at": "2027-01-02T14:02:07.504702+00:00"
+  },
+  {
+   "post": "18108934007467353",
+   "account": "autocamp",
+   "at": "2027-01-02T14:02:07.504702+00:00"
+  },
+  {
+   "post": "18136661395830961",
+   "account": "pentagramdesign",
+   "at": "2027-01-02T14:02:07.504702+00:00"
+  },
+  {
+   "post": "18144307069729199",
+   "account": "olsonkundig",
+   "at": "2027-01-02T14:02:07.504702+00:00"
   }
  ],
- "last_pack": "2027-01-01",
+ "last_pack": "2027-01-02",
  "follow": [
   "obys_agency",
   "henninglarsenarchitects",
   "yabupushelberg",
-  "instrument"
+  "instrument",
+  "studiomk27",
+  "schoolofmotion"
  ],
  "links": [
   "https://blog.readymag.com/designers-responsibility/",
-  "https://blog.readymag.com/what-keeps-a-brand-identity-alive/"
+  "https://blog.readymag.com/what-keeps-a-brand-identity-alive/",
+  "https://blog.readymag.com/how-to-develop-design-judgment/"
  ],
  "usage": [
   {
@@ -253,6 +286,11 @@
    "day": "2027-01-01",
    "in": 2557,
    "out": 4762
+  },
+  {
+   "day": "2027-01-02",
+   "in": 2505,
+   "out": 3713
   }
  ]
 }
